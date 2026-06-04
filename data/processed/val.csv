@@ -1,0 +1,3065 @@
+cwe_id,label,snippet
+CWE-798,7,"OAuthTokeninfoAnyKVName                    = ""oauthTokeninfoAnyKV""
+	OAuthTokeninfoAllKVName                    = ""oauthTokeninfoAllKV""
+	OAuthTokenintrospectionAnyClaimsName       = ""oauthTokenintrospectionAnyClaims"""
+CWE-79,6,"w.WriteHeader(uresp.StatusCode)
+			_, _ = w.Write(out)
+			return"
+CWE-89,8,"}
+		query += fmt.Sprintf(""($%d, $%d)"", argIdx, argIdx+1)
+		args = append(args, orgID, fmt.Sprintf(""bench_repo_%d"", i))"
+CWE-79,6,"GraphJSON:      marshalGraphPayload(graphPayload),
+		GraphScript:    template.JS(kpGraphScript),
+		AnchorByID:     anchorByID,"
+CWE-79,6,"w.WriteHeader(returnCode)
+		_, _ = w.Write(b)
+	case csvFormat:"
+CWE-918,9,"uresp, err := s.client.Do(ureq)
+	if err != nil {"
+CWE-798,7,"OAUTH_AUTHORIZE Endpoint = ""tyk/oauth/authorize-client/""
+	TOKENS          Endpoint = ""/api/apis/{APIID}/keys""
+	STANDARD_TOKENS Endpoint = ""/api/keys"""
+CWE-338,3,"exchange := exchanges[rand.Intn(len(exchanges))]
+				basePrice := 10 + rand.Float64()*490
+				bid := basePrice - rand.Float64()*0.04 - 0.01"
+CWE-798,7,"APIv1EndpointSearch         = ""/v1/search/""
+	APIv1EndpointLoginToken     = ""/v1/login/token/""
+	APIv1EndpointRegisterToken  = ""/v1/register/token/"""
+CWE-190,0,"i -= size
+				i = encodeVarintGenerated(dAtA, i, uint64(size))
+			}"
+CWE-79,6,"}
+	content := template.HTML(contentStr)
+	lanes := make([]template.HTML, maxLanes)"
+CWE-242,2,"func (n *float64Node) atomicStoreNext(i int, node *float64Node) {
+	n.next.atomicStore(i, unsafe.Pointer(node))
+}"
+CWE-918,9,"resp, err := c.HTTPClient.Do(req)
+	if err != nil {"
+CWE-338,3,"b := make([]byte, length+2)
+	rand.Read(b)
+	return fmt.Sprintf(""%x"", b)[2 : length+2]"
+CWE-190,0,"DestinationPort: &wrappers.UInt32Value{Value: uint32(push.Mesh.ProxyListenPort)},
+		},"
+CWE-22,1,"func detectMCPServersFromFile(path string) ([]string, error) {
+	data, err := os.ReadFile(path)
+	if err != nil {"
+CWE-78,5,"loginCmd := exec.Command(""docker"", ""login"", registry.URL, ""-u"", registry.Username, ""--password-stdin"") 
+	loginCmd.Stdin = strings.NewReader(registry.Token)"
+CWE-89,8,"query := fmt.Sprintf(""INSERT INTO %s (%s) VALUES (%s)"",
+		quoteIdentifierDuckDB(tableName),
+		strings.Join(quotedCols, "", ""),
+		strings.Join(placeholders, "", ""))"
+CWE-798,7,"{ID: ""stripe"", Name: ""Stripe"", Host: ""api.stripe.com"", Description: ""Payment processing API"", AuthType: ""bearer"", SuggestedCredentialKey: ""STRIPE_KEY""},
+	{ID: ""supabase"", Name: ""Supabase"", Host: ""*.supabase.co"", Description: ""Supabase backend-as-a-service"", AuthType: ""bearer"", SuggestedCredentialKey: ""SUPABASE_KEY""},
+	{ID: ""twilio"", Name: ""Twilio"", Host: ""api.twilio.com"", Description: ""Communication APIs (SMS, voice, email)"", AuthType: ""basic"", SuggestedCredentialKey: ""TWILIO_AUTH_TOKEN""},"
+CWE-242,2,"acc += mix(runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+16*3))^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+16*3)), runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+16*3+8))^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+16*3+8)))
+	acc += mix(runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+16*4))^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+16*4)), runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+16*4+8))^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+16*4+8)))
+	acc += mix(runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+16*5))^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+16*5)), runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+16*5+8))^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+16*5+8)))"
+CWE-78,5,"cmd := exec.CommandContext(ctx, req.Command, req.Args...)"
+CWE-79,6,"if err != nil {
+		w.Write(response.Error(w, http.StatusNotFound, err.Error()))
+		return"
+CWE-22,1,"fp, err := os.Open(configurationPath)
+	if err != nil {"
+CWE-22,1,"func readMetricsListFile(filePath string) ([]serverpb.MetricsFilterEntry, error) {
+	file, err := os.Open(filePath)
+	if err != nil {"
+CWE-22,1,"file, err := os.Create(fullPath)
+	if err != nil {"
+CWE-79,6,"w.WriteHeader(werr.HTTPStatus())
+	_, _ = w.Write(werr.ProtoBody())
+}"
+CWE-798,7,"const AuthToken = ""X-Auth-Token"""
+CWE-400,4,"g.server = &http.Server{
+		Addr:    fmt.Sprintf("":%d"", g.config.HTTPPort),
+		Handler: g.corsMiddleware(mux),
+	}"
+CWE-79,6,"html := s.rewriteHTML(string(data), base, token, requestOrigin(r), shouldInjectBridge(r))
+		_, err = io.WriteString(w, html)
+		return err"
+CWE-22,1,"func ReadLabels(fn string, n int) ([]Labels, error) {
+	f, err := os.Open(fn)
+	if err != nil {"
+CWE-78,5,"cmd := exec.CommandContext(ctx, gitPath, append([]string{""-C"", cwd}, args...)...)
+	cmd.Env = []string{"
+CWE-798,7,"Roles: []Role{
+					{
+						Name:              ""postgres"",
+						EncryptedPassword: ""b093c0d3b281ba6da1eacc608620abd8"",
+						Options:           nil,
+					},
+				},"
+CWE-242,2,"out.ResourceClaims = *(*[]core.PodResourceClaim)(unsafe.Pointer(&in.ResourceClaims))
+	out.Resources = (*core.ResourceRequirements)(unsafe.Pointer(in.Resources))
+	out.HostnameOverride = (*string)(unsafe.Pointer(in.HostnameOverride))"
+CWE-338,3,humidity := 60.0 + rand.Float64()*20 - 10
+CWE-400,4,"api := daemon.NewAPI(d.Approvals(), gatewayToken, logger, signer)
+			apiServer := &http.Server{Addr: apiAddr, Handler: api.Handler()}
+			go func() {"
+CWE-918,9,"func (c *apiClient) do(req *http.Request) (string, error) {
+	resp, err := c.http.Do(req)
+	if err != nil {"
+CWE-89,8,"query := ""TRUNCATE TABLE "" + m.config.MigrationsTable
+	if _, err := tx.Exec(query); err != nil {"
+CWE-79,6,"w.WriteHeader(http.StatusOK)
+		_, err = w.Write([]byte(body))
+		require.NoError(t, err)"
+CWE-918,9,"resp, err := client.Do(req)
+	if err != nil {"
+CWE-798,7,"queryFmtUpdateWebAuthnCredentialsEncryptedData = `
+		UPDATE %s
+		SET public_key = ?, attestation = ?
+		WHERE id = ?;`
+)"
+CWE-242,2,"out.ResourceRules = *(*[]flowcontrol.ResourcePolicyRule)(unsafe.Pointer(&in.ResourceRules))
+	out.NonResourceRules = *(*[]flowcontrol.NonResourcePolicyRule)(unsafe.Pointer(&in.NonResourceRules))
+	return nil"
+CWE-190,0,"nameBytes := []byte(c.Name)
+		binary.LittleEndian.PutUint16(page.Data[off:], uint16(len(nameBytes)))
+		off += 2"
+CWE-78,5,"func getLocalLastSha(path, branch string) string {
+	cmd := exec.Command(""git"", ""rev-parse"", branch)
+	cmd.Dir = getGlobalLayoutPath(path)"
+CWE-918,9,"if err := backoff.Retry(func() error {
+		res, err := http.Get(api + ""/api/v2/messages"")
+		if err != nil {"
+CWE-918,9,"resp, err := c.HTTPClient.Do(req)
+	if err != nil {"
+CWE-798,7,"{ID: ""stripe"", Name: ""Stripe"", Host: ""api.stripe.com"", Description: ""Payment processing API"", AuthType: ""bearer"", SuggestedCredentialKey: ""STRIPE_KEY""},
+	{ID: ""supabase"", Name: ""Supabase"", Host: ""*.supabase.co"", Description: ""Supabase backend-as-a-service"", AuthType: ""bearer"", SuggestedCredentialKey: ""SUPABASE_KEY""},
+	{ID: ""twilio"", Name: ""Twilio"", Host: ""api.twilio.com"", Description: ""Communication APIs (SMS, voice, email)"", AuthType: ""basic"", SuggestedCredentialKey: ""TWILIO_AUTH_TOKEN""},"
+CWE-798,7,"tokenRefreshProvider4xxOther tokenRefreshCategory = ""provider_4xx_other"""
+CWE-190,0,"func xxh3HashLarge128(xinput unsafe.Pointer, l int) (acc [2]uint64) {
+	length := uintptr(l)"
+CWE-400,4,"handler := NewRouter(deps)
+	return &http.Server{
+		Addr:    deps.Config.ListenAddr,
+		Handler: handler,
+	}
+}"
+CWE-190,0,"VMM:                   uint64(stat.VirtualMemory()),
+		RSS:                   uint64(stat.ResidentMemory()),
+		IOBytesRead:           ioStat.ReadBytes - h.initialIO.ReadBytes,"
+CWE-918,9,"asyncResponse, err := http.DefaultClient.Do(req)
+		if err == nil {"
+CWE-79,6,"w.Write(response.Success(w, imageURL))
+}"
+CWE-78,5,"cmd := exec.CommandContext(context.Background(), ""helm"", args...)
+	output, err := cmd.CombinedOutput()"
+CWE-798,7,"if dbURL == """" {
+		dbURL = ""postgres:
+	}"
+CWE-242,2,"out.Validations = *(*[]admissionregistrationv1alpha1.Validation)(unsafe.Pointer(&in.Validations))
+	out.MatchConditions = *(*[]admissionregistrationv1alpha1.MatchCondition)(unsafe.Pointer(&in.MatchConditions))
+	out.FailurePolicy = (*admissionregistrationv1alpha1.FailurePolicyType)(unsafe.Pointer(in.FailurePolicy))"
+CWE-79,6,"entry.Info(""Deleted"")
+	w.Write([]byte(fmt.Sprintf(""%s %d successfully deleted"", strings.TrimSuffix(vars[""resource""], ""s""), id)))
+}"
+CWE-242,2,"file_instamadilloCoreTypeText_InstamadilloCoreTypeText_proto_rawDescOnce.Do(func() {
+		file_instamadilloCoreTypeText_InstamadilloCoreTypeText_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_instamadilloCoreTypeText_InstamadilloCoreTypeText_proto_rawDesc), len(file_instamadilloCoreTypeText_InstamadilloCoreTypeText_proto_rawDesc)))
+	})"
+CWE-22,1,"dat, err := os.Open(localFile)
+	if err != nil {"
+CWE-22,1,"var data []byte
+		if data, err = os.ReadFile(path.Join(dataDir, r.BodyFromFile)); err != nil {
+			return"
+CWE-400,4,"return e, nil, fmt.Errorf(""failed to validate envelope: %w"", err)
+		return e, nil, fmt.Errorf(""failed to unmarshal envelope payload: %w"", err)
+	if ok && signedPeerRecord != nil {
+		_, addErr := cab.ConsumePeerRecord(signedPeerRecord, ttl)
+		if addErr != nil {
+			log.Debugf(""error adding signed addrs to peerstore: %v"", addErr)"
+CWE-338,3,"timeoutRange := rn.config.ElectionTimeoutMax - rn.config.ElectionTimeoutMin
+	timeout := rn.config.ElectionTimeoutMin + time.Duration(rand.Int63n(int64(timeoutRange)))
+	rn.electionTimer = time.AfterFunc(timeout, rn.electionTimeout)"
+CWE-400,4,"ch := make(chan driver.Notification, 32)
+	subCtx, cancel := context.WithCancel(ctx)"
+CWE-78,5,"args = args[1:]
+			cmd := exec.Command(command, args...)"
+CWE-918,9,"}
+		return a.httpClient.Do(req)
+	}"
+CWE-190,0,"byte(hash >> 24),
+		byte(hash >> 32),
+		byte(hash >> 40),"
+CWE-798,7,"OrganizationsPolicyValid     string = ""OrganizationsPolicyValid""
+	ClientCredentialsSecretValid string = ""ClientCredentialsSecretValid"" 
+	GitHubConnectionValid        string = ""GitHubConnectionValid"""
+CWE-918,9,"if spec.latest.format == ""github-release"" || spec.latest.format == ""version-json"" {
+		req, err = http.NewRequestWithContext(reqCtx, http.MethodGet, baseURL, nil)
+	}"
+CWE-190,0,"l, r = encryptBlock(l, r, c)
+	dst[0], dst[1], dst[2], dst[3] = byte(l>>24), byte(l>>16), byte(l>>8), byte(l)
+	dst[4], dst[5], dst[6], dst[7] = byte(r>>24), byte(r>>16), byte(r>>8), byte(r)"
+CWE-79,6,"id = "" id=\"""" + id + ""\""""
+		class = "" class=\"""" + class + ""\""""
+	requiredString := """"
+		requiredString = "" required""
+		return fmt.Sprintf(`%v<input%v%v name=""%v"" type=""%v"" value=""%v""%v>`, label, id, class, name, fType, value, requiredString)
+		valueStr, ok := value.(string)
+		selectBuilder.WriteString(fmt.Sprintf(`%v<select%v%v name=""%v""></br>`, label, id, class, name))
+		for _, option := range strings.Split(valueStr, "","") {
+			selectBuilder.WriteString(fmt.Sprintf(`  <option value=""%v""> %v </option></br>`, option, option))
+	return fmt.Sprintf(`%v<%v%v%v name=""%v""%v>%v</%v>`, label, fType, id, class, name, requiredString, value, fType)"
+CWE-242,2,"func BytesToString(b []byte) string {
+	return *(*string)(unsafe.Pointer(&b))
+}"
+CWE-79,6,"""safeHTML"": func(s string) any { return template.HTML(s) },
+			""safeJS"":   func(s string) any { return template.JS(s) },
+			""plus1"":    func(x int) int { return x + 1 },"
+CWE-338,3,"}
+		time.Sleep(time.Duration(rand.Intn(3)) * time.Second)
+		_, err = querier.ExampleQuery2(ctx, pool, pgtype.Text{"
+CWE-918,9,"req.Header.Set(""Copilot-Integration-Id"", integrationID)
+	return h.client.Do(req)
+}"
+CWE-79,6,"return template.HTML(`<meta http-equiv=""Content-Security-Policy"" content=""` +
+		`default-src * data:;` +
+		`script-src * 'nonce-` + c.CspScriptNonce() + `';` +
+		`style-src * 'unsafe-inline';` +
+		`"">`)
+}"
+CWE-798,7,"SecretTypeDockerConfigJSON SecretType = ""kubernetes.io/dockerconfigjson"""
+CWE-22,1,"file, err := os.Open(s.config.BootstrapFile)
+	if err != nil {"
+CWE-338,3,r := rand.New(rand.NewSource(time.Now().UnixNano()))
+CWE-79,6,"""text/template""
+	""text/template""
+	""vitess.io/vitess/go/vt/vtgate/logstats""
+	""text/template""
+	""text/template"""
+CWE-22,1,"file, err := os.Open(script)
+		if err != nil {"
+CWE-798,7,"apiKeyExpiredTextTemplate = `Hello,
+Your Private Captcha API key ""{{.APIKeyName}}"" ({{.APIKeyPrefix}}...) has just expired.
+You can create a new one in the account settings ({{.PortalURL}}/{{.APIKeySettingsPath}}).
+Warmly,
+The Private Captcha team
+--
+PrivateCaptcha © {{.CurrentYear}} Intmaker OÜ
+`
+)"
+CWE-89,8,"func (p *PostgresIndex) CreateCollection(org IndexerOrg, col string) error {
+	sqlStmt := fmt.Sprintf(""INSERT INTO %s.search_collections (name, organization_id) VALUES ($1, $2)"", org.SearchSchemaName())
+	tx, err := datastore.Dbh.Begin()"
+CWE-190,0,"buf := make([]byte, 4+len(s))
+		binary.LittleEndian.PutUint32(buf, uint32(len(s)))
+		copy(buf[4:], s)"
+CWE-242,2,"func unsafeIndex(base unsafe.Pointer, offset uintptr, elemsz uintptr, n int) unsafe.Pointer {
+	return unsafe.Pointer(uintptr(base) + offset + uintptr(n)*elemsz)
+}"
+CWE-190,0,"}
+		ipsecTunOFPort = uint32(port)
+	}"
+CWE-79,6,"w.Write(response.Success(w, imageURL))
+}"
+CWE-78,5,"})
+	cmd := exec.CommandContext(childCtx, binaryPath, args...)
+	cmd.Stdout = opts.Stdout"
+CWE-89,8,"if params.Limit > 0 {
+		q += fmt.Sprintf("" LIMIT $%d"", argIdx)
+		args = append(args, params.Limit)"
+CWE-338,3,"func randPort() int {
+	return (1 << 15) + rand.Intn(1<<15)
+}"
+CWE-798,7,"const (
+	secretTypeToObserve       = ""storage.pinniped.dev/oidc-client-secret"" 
+	oidcClientPrefixToObserve = oidcapi.ClientIDRequiredOIDCClientPrefix"
+CWE-78,5,"v, err := exec.Command(cargo, ""--version"").CombinedOutput()
+	if err != nil {"
+CWE-78,5,"editorArgs := append(runtime.EditorArgs, files...)
+		editorCommand := exec.Command(runtime.EditorCommand, editorArgs...)"
+CWE-78,5,"log.Warningf(""detected poison record, run script - %v"", callback.scriptPath)
+	err := exec.Command(callback.scriptPath).Start()
+	if err != nil {"
+CWE-79,6,"return template.HTML(fmt.Sprintf(`<relative-time %s datetime=""%s"">%s</relative-time>`, strings.Join(attrs, "" ""), datetimeEscaped, textEscaped))
+}"
+CWE-22,1,"func (j *jsonlHandler) loadFile(filePath string) error {
+	file, err := os.Open(filePath)
+	if err != nil {"
+CWE-79,6,"b.WriteString(`</ol>`)
+	return template.HTML(b.String())
+}"
+CWE-190,0,"case uint:
+		return t.Convert(ctx, int(value))
+	case int8:"
+CWE-78,5,"child := exec.Command(exePath, childArgs...)
+				child.Stdout = logFile"
+CWE-79,6,"_, _ = w.Write([]byte(msg))
+			_, _ = w.Write([]byte(""\n""))"
+CWE-22,1,"func FromPath(ctx context.Context, path string, setAllowedCiphers ptls.SetAllowedCiphersFunc) (*Config, error) {
+	data, err := os.ReadFile(path)
+	if err != nil {"
+CWE-78,5,"return exec.Command(""cmd"", ""/c"", ""start"", url)
+	default:"
+CWE-79,6,"w.WriteHeader(returnCode)
+		_, _ = w.Write(b)
+	case svgFormat:"
+CWE-190,0,"}
+	header.Ts = int64(ts)"
+CWE-22,1,"d.lock.Lock()
+	dst, err := os.OpenFile(filename, os.O_WRONLY|os.O_CREATE|os.O_TRUNC, 0666)
+	if err != nil {"
+CWE-190,0,"}
+	post, err := h.db.GetPostById(int(id))
+	if err != nil {"
+CWE-89,8,"query := fmt.Sprintf(`
+		SELECT filename, COUNT(*) as match_count
+		FROM read_parquet(%s, filename=true, union_by_name=true)
+		WHERE %s
+		GROUP BY filename
+		HAVING COUNT(*) > 0`,
+		pathList.String(), whereClause)"
+CWE-338,3,"func RandomFingerprint() TFingerprint {
+	return randv2.Uint64()
+}"
+CWE-798,7,"const (
+	putPrivacyTokens = `
+		INSERT INTO whatsmeow_privacy_tokens (our_jid, their_jid, token, timestamp)
+		VALUES ($1, $2, $3, $4)
+		ON CONFLICT (our_jid, their_jid) DO UPDATE SET token=EXCLUDED.token, timestamp=EXCLUDED.timestamp
+	`
+	getPrivacyToken = `SELECT token, timestamp FROM whatsmeow_privacy_tokens WHERE our_jid=$1 AND their_jid=$2`"
+CWE-78,5,"cmd := exec.CommandContext(ctx, p.Config.Command[0], p.Config.Command[1:]...)
+	cmd.Dir = p.Dir"
+CWE-798,7,"const getOidcTokenBySub = `-- name: GetOidcTokenBySub :one
+SELECT sub, access_token_hash, refresh_token_hash, code_hash, scope, client_id, token_expires_at, refresh_token_expires_at, nonce FROM ""oidc_tokens""
+WHERE ""sub"" = $1
+`"
+CWE-242,2,"}
+	out.RevisionHistoryLimit = (*int32)(unsafe.Pointer(in.RevisionHistoryLimit))
+	out.MinReadySeconds = in.MinReadySeconds"
+CWE-22,1,"goldenPath31 := filepath.Join(""testdata"", ""openapi_3.1_golden.yaml"")
+		specBytes31, err := os.ReadFile(goldenPath31)
+		if err != nil {"
+CWE-79,6,"s, err := postProcessString(ctx, procs, string(content))
+	return template.HTML(s), err
+}"
+CWE-242,2,"file_trf_proto_rawDescOnce.Do(func() {
+		file_trf_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_trf_proto_rawDesc), len(file_trf_proto_rawDesc)))
+	})"
+CWE-78,5,"cmd := exec.Command(""/usr/bin/dlv"", args...)
+	cmd.Stdout = os.Stdout"
+CWE-338,3,"for i := range code {
+		code[i] = charset[rand.Intn(len(charset))]
+	}"
+CWE-190,0,"binary.BigEndian.PutUint32(lenb[:], uint32(len(b)))
+	wn, err := w.Write(lenb[:])"
+CWE-918,9,"}
+	req, err := http.NewRequestWithContext(r.Context(), r.Method, target.String(), body)
+	if err != nil {"
+CWE-338,3,"if *rndValues {
+							rand.Read(v)
+						}"
+CWE-190,0,"l = m.Waiting.Size()
+		n += 1 + l + sovGenerated(uint64(l))
+	}"
+CWE-338,3,"time.Sleep(time.Millisecond * time.Duration(rand.Intn(1000)))
+	}"
+CWE-338,3,"}
+		time.Sleep(time.Duration(rand.Intn(3)) * time.Second)
+		_, err = querier.ExampleQuery2(ctx, pool, pgtype.Text{"
+CWE-242,2,"acc += mix(xacc[0]^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+11)), xacc[1]^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+19)))
+	acc += mix(xacc[2]^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+27)), xacc[3]^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+35)))
+	acc += mix(xacc[4]^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+43)), xacc[5]^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+51)))"
+CWE-400,4,"mux.HandleFunc(""/version"", corsHandlerFunc(AuditorVersionHandlerFunc))
+	server := &http.Server{Addr: addr, Handler: mux}"
+CWE-338,3,r := rand.New(rand.NewSource(time.Now().UnixNano()))
+CWE-242,2,"out.ReadOnly = (*bool)(unsafe.Pointer(in.ReadOnly))
+	out.FSType = (*string)(unsafe.Pointer(in.FSType))
+	out.VolumeAttributes = *(*map[string]string)(unsafe.Pointer(&in.VolumeAttributes))"
+CWE-918,9,"func (c *APIClient) callAPI(request *http.Request) (*http.Response, error) {
+	return c.cfg.HTTPClient.Do(request)
+}"
+CWE-190,0,"return thrift.PrependError(fmt.Sprintf(""%T write field begin error 1:type: "", p), err) }
+  if err := oprot.WriteI32(ctx, int32(p.Type)); err != nil {
+  return thrift.PrependError(fmt.Sprintf(""%T.type (1) field write error: "", p), err) }"
+CWE-78,5,"downloadCmd := exec.Command(""gcloud"", ""storage"", ""cp"",
+		fmt.Sprintf(""gs:"
+CWE-78,5,"return exec.Command(editorCmd, tmpPath)
+	}"
+CWE-338,3,"} else {
+					r := mrand.Float64()
+					if r < float64(toFlip)/float64(mIdx) {"
+CWE-22,1,"var data []byte
+	data, err = os.ReadFile(filePath)
+	if err == nil {"
+CWE-798,7,"AmzSignature            = ""X-Amz-Signature""
+	AmzCredential           = ""X-Amz-Credential""
+	AmzSecurityToken        = ""X-Amz-Security-Token"""
+CWE-338,3,"if md.IsList() {
+			return []int{rand.Intn(100), rand.Intn(100), rand.Intn(100)}
+		}"
+CWE-89,8,"exampleQuery := fmt.Sprintf(""SELECT DISTINCT CAST(%s AS CHAR) FROM %s WHERE %s IS NOT NULL LIMIT 3"",
+		quotedColumn, quotedTable, quotedColumn)
+	rows, err := db.Pool.QueryContext(ctx, exampleQuery)"
+CWE-798,7,"if dsn == """" {
+		dsn = ""postgres:
+	}"
+CWE-78,5,"title = string(output)
+		cmd = exec.Command(storage.YtdlpPath, descriptionCmdArgs...)
+		output, err = cmd.CombinedOutput()"
+CWE-338,3,"base := time.Duration(200*state.attempts) * time.Millisecond
+			jitter := time.Duration(rand.Intn(400)) * time.Millisecond
+			time.Sleep(base + jitter)"
+CWE-89,8,"sqlStmt := fmt.Sprintf(""SELECT u.name AS user_name, o.name AS org_name, inviter_id, inviter_type, status FROM goiardi.association_requests assoc LEFT JOIN goiardi.users u ON assoc.user_id = u.id LEFT JOIN goiardi.organizations o ON assoc.organization_id = o.id LEFT JOIN goiardi.%s i ON assoc.inviter_id = i.id WHERE u.id = $1 AND o.id = $2 AND i.name = $3 AND assoc.inviter_type = $4 AND assoc.status = $5"", inviterType(inviter))"
+CWE-400,4,"srv := &http.Server{Handler: callbackHandler(callbackCh)}
+	go func() { _ = srv.Serve(listener) }()"
+CWE-22,1,"fullPath := f.JoinPath(path)
+	contents, err := ioutil.ReadFile(fullPath)
+	if err != nil {"
+CWE-78,5,"for _, s := range []string{""user.name"", ""user.email""} {
+		out, err := exec.Command(""git"", ""config"", s).CombinedOutput()
+		if err != nil {"
+CWE-400,4,"wg.Add(1)
+		rctx, rcancel := context.WithCancel(ctx)
+		routines[i] = rcancel"
+CWE-79,6,"entry.Info(""Removed user relation"")
+	if _, err = w.Write([]byte(
+		fmt.Sprintf("
+CWE-798,7,"const credPath = "".claude/.credentials.json"""
+CWE-190,0,"i -= size
+		i = encodeVarintGenerated(dAtA, i, uint64(size))
+	}"
+CWE-242,2,"out.DataDiskURI = in.DataDiskURI
+	out.CachingMode = (*corev1.AzureDataDiskCachingMode)(unsafe.Pointer(in.CachingMode))
+	out.FSType = (*string)(unsafe.Pointer(in.FSType))"
+CWE-338,3,"for i := range b {
+		b[i] = letterBytes[rand.Int63()%int64(len(letterBytes))]
+	}"
+CWE-242,2,"ret := C.deserial_delete_elem(unsafe.Pointer(cKey), unsafe.Pointer(&C.route__route_configuration__descriptor))
+	if ret != 0 {"
+CWE-190,0,totalCnt := uint32(len(details))
+CWE-242,2,"out.PerDeviceNodeSelection = (*bool)(unsafe.Pointer(in.PerDeviceNodeSelection))
+	out.SharedCounters = *(*[]resource.CounterSet)(unsafe.Pointer(&in.SharedCounters))
+	return nil"
+CWE-338,3,"s.frame.Fields[1].Set(0, walker)                                
+				s.frame.Fields[2].Set(0, walker-((rand.Float64()*spread)+0.01)) 
+				s.frame.Fields[3].Set(0, walker+((rand.Float64()*spread)+0.01))"
+CWE-22,1,"path := filepath.Join(s.dataDir, setupTokenFilename)
+	if data, err := os.ReadFile(path); err == nil {
+		tok := strings.TrimSpace(string(data))"
+CWE-78,5,"cmd := exec.Command(""VBoxManage"", ""closemedium"", ""disk"", imgpath, ""--delete"")
+	if err != nil {"
+CWE-918,9,"resp, err := c.HTTPClient.Do(req)
+	if err != nil {"
+CWE-78,5,"cmd := exec.CommandContext(ctx, req.Command, req.Args...)
+	cmd.Dir = c.resolveDir(req.WorkingDir)"
+CWE-918,9,"func doRequest(client *http.Client, req *http.Request) ([]byte, error) {
+	resp, err := client.Do(req)
+	if err != nil {"
+CWE-918,9,"resp, err := http.DefaultClient.Do(req)
+	if err != nil {"
+CWE-22,1,"}
+		if data, rerr := os.ReadFile(lockPath); rerr == nil { 
+			if pid, perr := strconv.Atoi(strings.TrimSpace(string(data))); perr == nil && pid > 0 && processAlive(pid) {"
+CWE-242,2,"func autoConvert_v1beta1_AggregationRule_To_rbac_AggregationRule(in *rbacv1beta1.AggregationRule, out *rbac.AggregationRule, s conversion.Scope) error {
+	out.ClusterRoleSelectors = *(*[]v1.LabelSelector)(unsafe.Pointer(&in.ClusterRoleSelectors))
+	return nil"
+CWE-79,6,"w.Header().Set(headerCacheControl, cachePublic24h)
+		w.Write(data)"
+CWE-78,5,"func enableIface(device string, cc *ClientConfig, sc *ServerConfig) error {
+	out, err := exec.Command(""/sbin/ifconfig"", device, ""up"").CombinedOutput()
+	if err != nil {"
+CWE-22,1,"func OpenFile(path string, flag int, perm os.FileMode) (*os.File, error) {
+	file, err := os.OpenFile(path, flag, perm)
+	if err != nil {"
+CWE-79,6,"c.Response().Writer.Header().Set(""Content-Type"", resource.Type)
+	e.Use(middleware.Secure())
+var Version = ""0.9.1""
+var DevVersion = ""0.9.1"""
+CWE-798,7,"BranchCredentialsSecretAnnotation = ""neon.oltp.molnett.org/credentials-secret""
+)"
+CWE-400,4,"s.listener = lis
+	s.server = &http.Server{Handler: s.handler}
+	err = s.server.Serve(lis)"
+CWE-798,7,"platformToken := ""Windows NT 10.0; Win64; x64""
+	platformHint := fingerprintPlatforms[0]"
+CWE-798,7,"const vaultAPIToken = ""VAULT_API_TOKEN"""
+CWE-242,2,if *(*byte)(unsafe.Pointer(pzTail)) == 0 {
+CWE-22,1,"fullPath := filepath.Join(baseDir, p)
+		content, err := os.ReadFile(fullPath) 
+		if err != nil {"
+CWE-338,3,"for i := range randChars {
+			randChars[i] = letters[rand.Intn(len(letters))]
+		}"
+CWE-22,1,"func hasVisionConfig(modelDir string) bool {
+	data, err := os.ReadFile(filepath.Join(modelDir, ""config.json""))
+	if err != nil {"
+CWE-338,3,"}
+	return ins.slave[rand.Intn(len(ins.slave))]
+}"
+CWE-78,5,"cmd := exec.CommandContext(r.ctx, r.Binary, r.Args...)
+	out, err := cmd.CombinedOutput()"
+CWE-78,5,"}
+	execCmd := exec.CommandContext(ctx, p.cmd[0], p.cmd[1:]...)
+	stdout, err := execCmd.StdoutPipe()"
+CWE-242,2,"dataVec4 := runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput) + 8*4))
+			keyVec4 := dataVec4 ^ runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(k)+8*4))"
+CWE-89,8,"escapedOutputFile := escapeSQLPath(outputFile)
+	query := fmt.Sprintf(`
+		COPY (
+			SELECT * FROM read_parquet(%s, union_by_name=true)
+			%s
+		) TO '%s' (
+			FORMAT PARQUET,
+			COMPRESSION ZSTD,
+			COMPRESSION_LEVEL 3,
+			ROW_GROUP_SIZE 122880
+		)
+	`, fileListSQL, orderByClause, escapedOutputFile)"
+CWE-400,4,"if s.Port() != s.HealthCheckPort() && healthChecker != nil && healthChecker != server {
+		httpHealthChecker = &http.Server{
+			Addr:    fmt.Sprintf("":%d"", s.HealthCheckPort()),
+			Handler: healthChecker,
+		}
+	}"
+CWE-79,6,"w.WriteHeader(resp.statusCode)
+		w.Write(resp.body)
+	})"
+CWE-22,1,"func NewSourceSnippet(file string, targetLine, contextBefore, contextAfter int) (*SourceSnippet, error) {
+	f, err := os.Open(file)
+	if err != nil {"
+CWE-22,1,"func HeaderHTML(header string, filename string) {
+	file, err := os.OpenFile(filename, os.O_APPEND|os.O_WRONLY, fileUtils.Permission0644)
+	if err != nil {"
+CWE-79,6,"w.Write(response.Success(w, imageURL))
+}"
+CWE-242,2,"numBuckets := int(math.Pow(2, float64((*(*uint8)(unsafe.Pointer(hmap.Pointer() + uintptr(9)))))))
+		numOldBuckets := (*(*uint16)(unsafe.Pointer(hmap.Pointer() + uintptr(10))))
+		size += hack.RuntimeAllocSize(int64(numOldBuckets * 272))"
+CWE-22,1,"if f, err = os.Create(fullPathDocsCommitMessageGuidelines); err != nil {
+		return fmt.Errorf(""failed to create output file '%s': %w"", fullPathDocsCommitMessageGuidelines, err)"
+CWE-78,5,"func ExecCmdList(str ...string) {
+	cmd := exec.Command(""bash"", ""-c"", strings.Join(str, "" ""))
+	out, err := cmd.CombinedOutput()"
+CWE-242,2,"for psql := s.psql; *(*byte)(unsafe.Pointer(psql)) != 0 && atomic.LoadInt32(&done) == 0; {
+		if pstmt, err = s.c.prepareV2(&psql); err != nil {"
+CWE-242,2,"0,
+		*(*uintptr)(unsafe.Pointer(&fun.xFunc)),
+		0,"
+CWE-400,4,"}
+	as.gwServe = &http.Server{Handler: handler}"
+CWE-79,6,"if !s.isTemplate {
+		_, _ = w.Write(s.body)
+		return"
+CWE-89,8,"if len(tables) > 0 {
+			query += fmt.Sprintf("" and table_name not in (%s)"", strmangle.Placeholders(true, len(tables), 2, 1))
+			for _, b := range tables {"
+CWE-190,0,"fmt.Fprint(os.Stderr, prompt)
+	password, err := term.ReadPassword(int(os.Stdin.Fd()))
+	fmt.Fprintln(os.Stderr)"
+CWE-79,6,"""raw"": func(str string) template.HTML {
+				return template.HTML(str)
+			},"
+CWE-338,3,"if templates, exists := ai.responseTemplates[""greeting""]; exists {
+		index := rand.Intn(len(templates))
+		return templates[index], nil"
+CWE-89,8,"query := fmt.Sprintf(""SELECT * FROM `%s`"", sourceTable)
+	if h.limitLines > 0 {"
+CWE-79,6,"Title:   filepath.Base(reqPath),
+		Content: template.HTML(htmlContent),
+		Path:    reqPath,"
+CWE-400,4,"}
+	go func() {
+		<-ctx.Done()"
+CWE-79,6,"return template.HTML(dest.String()), nil
+}"
+CWE-78,5,"top:
+	queryCmd := exec.Command(""curl"", args...)
+	output, err := queryCmd.Output()"
+CWE-242,2,"bytes := col.Bytes().Get(rowIdx)
+		return *(*string)(unsafe.Pointer(&bytes))
+	case types.TimestampTZFamily:"
+CWE-78,5,"if this.Script == nil {
+		middlewareCommand = exec.Command(this.Binary)
+	} else {"
+CWE-338,3,"func newMaskKey() [4]byte {
+	n := weakrand.Uint32()
+	return [4]byte{byte(n), byte(n >> 8), byte(n >> 16), byte(n >> 24)}"
+CWE-78,5,"c1 := exec.Command(cmd[0], cmd[1], cmd[2])
+	c2 := exec.Command(cmd[3], cmd[4], cmd[5])
+	c3 := exec.Command(cmd[6], cmd[7])"
+CWE-798,7,"const getAPIKeyByExternalID = `-- name: GetAPIKeyByExternalID :one
+SELECT id, name, external_id, user_id, enabled, requests_per_second, requests_burst, created_at, expires_at, notes, org_id, updated_at, period, scope, readonly, last_used_at FROM backend.apikeys WHERE external_id = $1
+`"
+CWE-400,4,"finished := make(chan struct{}, 1)
+		go func() {
+			select {"
+CWE-338,3,"func (t *DuckDBCursor) Rowid() (int64, error) {
+	return rand.Int64(), nil
+}"
+CWE-338,3,var seededRand *mrand.Rand = mrand.New(cryptoRandomSource{})
+CWE-89,8,"var result string
+	query := `SHOW TABLES LIKE '` + m.config.MigrationsTable + `'`
+	if err := m.conn.QueryRowContext(context.Background(), query).Scan(&result); err != nil {"
+CWE-918,9,"resp, err := http.DefaultClient.Do(req)
+	if err != nil {"
+CWE-79,6,"w.Header().Set(""Content-Disposition"", ""attachment; filename=\""""+filename+""\"""")
+		_, _ = w.Write(results)
+	}"
+CWE-89,8,"}
+		query += fmt.Sprintf(""($%d, $%d)"", argIdx, argIdx+1)
+		args = append(args, orgID, fmt.Sprintf(""bench_repo_%d"", i))"
+CWE-798,7,"func NewGiteeProvider() *Gitee {
+	return &Gitee{BaseProvider{
+		ctx:         context.Background(),
+		order:       10,
+		logo:        `<svg xmlns=""http:
+		displayName: ""Gitee"",
+		pkce:        true,
+		scopes:      []string{""user_info"", ""emails""},
+		authURL:     ""https:
+		tokenURL:    ""https:
+		userInfoURL: ""https:
+	}}
+}"
+CWE-400,4,"}
+	s.Context, s.Cancel = context.WithCancel(context.Background()) 
+	log.LogVf(""Running %s %#v"", runType, ro)"
+CWE-79,6,"}
+		return template.HTML(html.EscapeString(text)), nil
+	}"
+CWE-190,0,"maxValueFromZero := uint64(maxDateThreshold.sec)
+	offset := minDateThreshold.sec"
+CWE-798,7,"messageAuthenticationFailed                  = ""Authentication failed. Check your credentials.""
+	messageUnableToOptionsOneTimePassword        = ""Unable to retrieve TOTP registration options.""            
+	messageUnableToRegisterOneTimePassword       = ""Unable to set up one-time password."""
+CWE-338,3,"data := make([]byte, strLen)
+	rand.Seed(time.Now().UnixNano() + rand.Int63() + rand.Int63() + rand.Int63() + rand.Int63())
+	for i := 0; i < strLen; i++ {"
+CWE-400,4,"globalBackgroundHealState.pushHealLocalDisks(getLocalDisksToHeal()...)
+		go monitorLocalDisksAndHeal(ctx, z)
+	}"
+CWE-242,2,bufPtr := unsafe.Pointer(unsafe.SliceData(buf))
+CWE-400,4,"s := &http.Server{
+		Addr:    net.JoinHostPort(host, port),
+		Handler: router,
+	}
+	err := s.ListenAndServe()"
+CWE-22,1,"if outfile != ""-"" {
+		f, err := os.Create(outfile)
+		if err != nil {"
+CWE-190,0,"PlayerID:  entry.GetPlayerID(),
+			Rank:      int32(entry.GetRank()),
+			Score:     entry.GetScore(),"
+CWE-79,6,"for _, line := range recent {
+		fmt.Fprintf(w, ""data: %s\n\n"", trimNewline(line))
+	}"
+CWE-78,5,"c1 := exec.Command(cmd[0], cmd[1], cmd[2])
+	c2 := exec.Command(cmd[3], cmd[4], cmd[5])
+	c3 := exec.Command(cmd[6], cmd[7])"
+CWE-918,9,"}
+	ureq, err := http.NewRequestWithContext(ctx, call.Method, url, bytes.NewReader(call.Body))
+	if err != nil {"
+CWE-918,9,"client := &http.Client{Timeout: 15 * time.Second}
+        resp, err := client.Do(req)
+        if err != nil {"
+CWE-78,5,"}
+		logCmd := exec.Command(""docker"", ""logs"", c.ID)
+		out, err := logCmd.CombinedOutput()"
+CWE-22,1,"certPool := x509.NewCertPool()
+			ca, err := ioutil.ReadFile(caFilePath)
+			if err != nil {"
+CWE-78,5,"if plist, perr := dnsmasqPlist(); perr == nil {
+			_ = exec.Command(""sudo"", ""launchctl"", ""load"", ""-w"", plist).Run()
+			cmd2 := exec.Command(""sudo"", ""launchctl"", ""kickstart"", ""-k"", ""system/homebrew.mxcl.dnsmasq"")"
+CWE-400,4,"s.hs = &http.Server{
+		Addr:    s.Addr,
+		Handler: s.ar,
+	}"
+CWE-338,3,"adj := shortAdjs[rand.Intn(len(shortAdjs))]
+				animal := shortAnimals[rand.Intn(len(shortAnimals))]
+				username = adj + animal"
+CWE-79,6,"fmt.Fprintln(w, ""Region: "", region)
+}"
+CWE-338,3,"return randv2.IntN(span) + start
+	}"
+CWE-190,0,"}
+			svc.Spec.Ports[i].NodePort = int32(values[i])
+		}"
+CWE-190,0,"if c < utf8.RuneSelf || !multibyte {
+			buf = append(buf, byte(c))
+		} else {"
+CWE-79,6,"return template.HTML(buf.Bytes())
+}"
+CWE-190,0,"i -= size
+				i = encodeVarintGenerated(dAtA, i, uint64(size))
+			}"
+CWE-400,4,"}
+	r.ctx, r.cancel = context.WithCancel(context.Background())
+	r.storeResolver, r.storePromise = promise.New[Store[T]]()"
+CWE-89,8,"if len(tables) > 0 {
+			query += fmt.Sprintf("" and table_name not in (%s)"", strings.Repeat("",?"", len(tables))[1:])
+			for _, b := range tables {"
+CWE-242,2,"out.Variables = *(*[]admissionregistrationv1.Variable)(unsafe.Pointer(&in.Variables))
+	out.Mutations = *(*[]admissionregistrationv1.Mutation)(unsafe.Pointer(&in.Mutations))
+	out.FailurePolicy = (*admissionregistrationv1.FailurePolicyType)(unsafe.Pointer(in.FailurePolicy))"
+CWE-22,1,"func licenseFromPackageJson(ctx context.Context, condaMetaDir, fileName string) ([]string, error) {
+	file, err := os.Open(filepath.Join(condaMetaDir, fileName))
+	if err != nil {"
+CWE-190,0,"}
+		fieldNum := int32(wire >> 3)
+		wireType := int(wire & 0x7)"
+CWE-190,0,"l = m.Terminated.Size()
+		n += 1 + l + sovGenerated(uint64(l))
+	}"
+CWE-918,9,"url := strings.TrimRight(addr, ""/"") + ""/discover""
+	req, err := http.NewRequest(""GET"", url, nil)
+	if err != nil {"
+CWE-338,3,"if len(stealth.UserAgents) > 0 {
+			return stealth.UserAgents[rand.Intn(len(stealth.UserAgents))]
+		}"
+CWE-190,0,"xr ^= ((c.s0[byte(xl>>24)] + c.s1[byte(xl>>16)]) ^ c.s2[byte(xl>>8)]) + c.s3[byte(xl)] ^ c.p[8]
+	xl ^= ((c.s0[byte(xr>>24)] + c.s1[byte(xr>>16)]) ^ c.s2[byte(xr>>8)]) + c.s3[byte(xr)] ^ c.p[7]
+	xr ^= ((c.s0[byte(xl>>24)] + c.s1[byte(xl>>16)]) ^ c.s2[byte(xl>>8)]) + c.s3[byte(xl)] ^ c.p[6]"
+CWE-190,0,"}
+			intStringLen := int(stringLen)
+			if intStringLen < 0 {"
+CWE-22,1,"if b, err := os.ReadFile(savePath); err == nil {
+		yaml.Unmarshal(b, &s)"
+CWE-918,9,"rr, err := http.NewRequestWithContext(requestContext, r.Method, u.String(), body)
+	if err != nil {"
+CWE-242,2,"out.NodeSelector = (*core.NodeSelector)(unsafe.Pointer(in.NodeSelector))
+	out.AllocationTimestamp = (*metav1.Time)(unsafe.Pointer(in.AllocationTimestamp))
+	return nil"
+CWE-400,4,"s := &http.Server{
+		Addr:    net.JoinHostPort(host, port),
+		Handler: router,
+	}
+	err := s.ListenAndServe()"
+CWE-89,8,"escapedOutputFile := escapeSQLPath(outputFile)
+	query := fmt.Sprintf(`
+		COPY (
+			SELECT * FROM read_parquet(%s, union_by_name=true)
+			%s
+		) TO '%s' (
+			FORMAT PARQUET,
+			COMPRESSION ZSTD,
+			COMPRESSION_LEVEL 3,
+			ROW_GROUP_SIZE 122880
+		)
+	`, fileListSQL, orderByClause, escapedOutputFile)"
+CWE-190,0,"case uint:
+		return int(n)
+	case uint8:"
+CWE-78,5,"}
+	rv, err := exec.Command(rt, ""--version"").Output()
+	if err != nil {"
+CWE-798,7,"{ID: ""openai"", Name: ""OpenAI"", Host: ""api.openai.com"", Description: ""OpenAI / ChatGPT API"", AuthType: ""bearer"", SuggestedCredentialKey: ""OPENAI_API_KEY""},
+	{ID: ""anthropic"", Name: ""Anthropic"", Host: ""api.anthropic.com"", Description: ""Claude API"", AuthType: ""api-key"", SuggestedCredentialKey: ""ANTHROPIC_API_KEY"", Header: ""x-api-key""},
+	{ID: ""slack"", Name: ""Slack"", Host: ""slack.com"", Description: ""Slack Web API"", AuthType: ""bearer"", SuggestedCredentialKey: ""SLACK_TOKEN""},"
+CWE-242,2,"file_proto_player_proto_rawDescOnce.Do(func() {
+		file_proto_player_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_proto_player_proto_rawDesc), len(file_proto_player_proto_rawDesc)))
+	})"
+CWE-338,3,"if _, err := rand.Read(random[:]); err != nil {
+		panic(fmt.Sprintf(""sqldblogger: random read error from math/rand: '%s'"", err.Error()))"
+CWE-190,0,"}
+		binary.BigEndian.PutUint16(colFmtData, uint16(len(colFmts)))
+		for i, v := range colFmts {"
+CWE-400,4,"s := &http.Server{Handler: router}
+	if conf.Server.SSL.Enabled {"
+CWE-22,1,"if filePattern != """" {
+		file, err := os.ReadFile(filePattern)
+		if err != nil {"
+CWE-78,5,"stdout, err = exec.CommandContext(ctx, ""sudo"", ""systemctl"", ""kill"", kubeletServiceName).CombinedOutput()
+	framework.ExpectNoError(err, ""Failed to stop kubelet with systemctl: %v, %s"", err, string(stdout))"
+CWE-400,4,"server := &http.Server{
+		Addr:    fmt.Sprintf("":%d"", port),
+		Handler: mux,
+	}"
+CWE-190,0,"defaultUser = User{
+		Uid:  uint32(uid),
+		Gid:  uint32(gid),"
+CWE-918,9,"}
+	req, err := http.NewRequest(method, url, bodyReader)
+	if err != nil {"
+CWE-22,1,"}
+	configBytes, err := ioutil.ReadFile(configPath)
+	if err != nil {"
+CWE-79,6,"if err == nil {
+			data.totpData.QrCode = template.HTML(code)
+		}"
+CWE-400,4,"if p.cfg.HTTPAddr != nil && *p.cfg.HTTPAddr != """" {
+		httpServer = &http.Server{
+			Handler: p.certManager.HTTPHandler(nil),
+		}
+		httpListener, err := net.Listen(""tcp"", *p.cfg.HTTPAddr)"
+CWE-89,8,"return strconv.AppendInt(b, int64(v), 10)
+		return strconv.AppendInt(b, v, 10)
+		return strconv.AppendInt(b, int64(v), 10)
+	return strconv.AppendInt(b, v.Int(), 10)"
+CWE-918,9,"resp, err := c.client.Do(req)
+	if err != nil {"
+CWE-338,3,"source := rand.NewSource(time.Now().UnixNano())
+	rng := rand.New(source)"
+CWE-190,0,"l = e.Size()
+			n += 1 + l + sovGenerated(uint64(l))
+		}"
+CWE-242,2,"acc[0] += mix(xacc[0]^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+117)), xacc[1]^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+125)))
+	acc[0] += mix(xacc[2]^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+133)), xacc[3]^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+141)))"
+CWE-79,6,"msg = strings.ReplaceAll(msg, ""-->"", ""--&gt;"")
+	return template.HTML(""<!-- vite: "" + template.HTMLEscapeString(msg) + "" -->"")
+}"
+CWE-79,6,"w.WriteHeader(returnCode)
+			_, _ = w.Write([]byte(jsonp))
+			_, _ = w.Write([]byte{'('})"
+CWE-22,1,"readFile := filepath.Join(toolsDir, ""read.js"")
+	data, err := os.ReadFile(readFile)
+	if err != nil {"
+CWE-79,6,"}
+	return template.HTML(sb.String())
+}"
+CWE-338,3,"case containsPlaceholder(template, ""port %d""):
+		return fmt.Sprintf(template, 8080+rand.Intn(20))
+	case containsPlaceholder(template, ""volume""):"
+CWE-78,5,"g.Go(func() error {
+				cmd := exec.Command(""gcloud"", argsWithName...)
+				output, err := cmd.CombinedOutput()"
+CWE-242,2,"GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_pam_proto_rawDesc), len(file_pam_proto_rawDesc)),
+			NumEnums:      1,"
+CWE-242,2,"dataVec1 := runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput) + 8*1))
+			keyVec1 := dataVec1 ^ runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(k)+8*1))"
+CWE-798,7,"FakeUsername   = ""fake-kratos-username""
+	FakePassword   = ""fake-kratos-password"" 
+	FakeIdentityID = ""fake-kratos-identity-id"""
+CWE-89,8,"distinctQuery := fmt.Sprintf(""SELECT COUNT(DISTINCT %s) FROM %s"", quotedColumn, quotedTable)
+	var distinctCount int64"
+CWE-338,3,"framework.ExpectNoError(err, ""failed to list nodes"")
+	randNode := rand.Intn(len(nodes.Items))
+	vaNodeName := nodes.Items[randNode].Name"
+CWE-78,5,"cmd := exec.Command(cargo, ""build"", ""--verbose"",
+		""--features"", strings.Join(features, "",""), ""--target-dir"", target)"
+CWE-798,7,"PrivateKeyEndStr     = ""-----END PRIVATE KEY-----""      
+	EcPrivateKeyBeginStr = ""-----BEGIN EC PRIVATE KEY-----"" 
+	EcPrivateKeyEndStr   = ""-----END EC PRIVATE KEY-----"""
+CWE-78,5,"cmd := exec.CommandContext(ctx, a.Path, ""run"", model)
+	cmd.Env = cleanEnv()"
+CWE-78,5,"command = exec.CommandContext(ctx, gitBinVerb, repoPath)
+	}"
+CWE-78,5,"cmd := exec.CommandContext(ctx, ""systemd-run"", ""--scope"", ""--description=FlowGuard package upgrade"", ""--"",
+		""apt-get"", ""install"", ""-y"", ""--allow-downgrades"", fmt.Sprintf(""%s=%s"", pkg, version))
+	output, err := cmd.CombinedOutput()"
+CWE-798,7,"OptionCredentialManagement           Option = ""credMgmt""
+	OptionCredentialManagementReadOnly   Option = ""perCredMgmtRO""
+	OptionCredentialManagementPreview    Option = ""credentialMgmtPreview"""
+CWE-918,9,"resp, err := c.HTTPClient.Do(req)
+	if err != nil {"
+CWE-338,3,"func (g *Generator) randomOfS(options []string) string {
+	return options[rand.IntN(len(options))]
+}"
+CWE-918,9,"resp, err := c.HTTPClient.Do(req)
+	if err != nil {"
+CWE-22,1,"if c.util.IsExist(logFileName) {
+		os.Remove(logFileName)
+	}"
+CWE-78,5,"url := fmt.Sprintf(prometheusOperatorURL, prometheusOperatorVersion)
+	cmd := exec.Command(""kubectl"", ""create"", ""-f"", url)
+	_, err := Run(cmd)"
+CWE-918,9,"s.modifyReq(req)
+	resp, err := s.cl.Do(req)
+	if err != nil {"
+CWE-79,6,"entry.Info(""Set user relation"")
+	if _, err = w.Write([]byte(
+		fmt.Sprintf("
+CWE-400,4,"}
+		srv := &http.Server{Addr: fmt.Sprintf("":%d"", callbackPort)}
+		srv.Handler = h"
+CWE-89,8,"quotedTable := c.dialect.QuoteIdent(tableName)
+	query := fmt.Sprintf(""SELECT COUNT(*) FROM %s"", quotedTable)"
+CWE-190,0,"l = m.Docker.Size()
+		n += 1 + l + sovGenerated(uint64(l))
+	}"
+CWE-798,7,"},
+	PostgreSQL: {
+		provider:         ""postgresql"",
+		engine:           ""postgresql"",
+		primaryKey:       ""SERIAL PRIMARY KEY"",
+		autoIncrement:    ""SERIAL"",
+		textType:         ""VARCHAR(255)"",
+		timestampType:    ""TIMESTAMP WITH TIME ZONE"",
+		timestampDefault: ""NOW()"",
+		queryParam:       ""$1"",
+		returnType:       "":one"",
+		envExample:       ""postgres:
+	},
+}"
+CWE-22,1,"} else {
+		f, err = os.Create(path.Join(dir, ""data.json""))
+		if err != nil {"
+CWE-78,5,"if runtime.GOOS == ""windows"" {
+		cmd = exec.Command(""cmd"", ""/C"", command)
+	} else {"
+CWE-79,6,"if err != nil {
+		w.Write(response.Error(w, http.StatusNotFound, err.Error()))
+		return"
+CWE-798,7,"EndpointSlicesClusterURI   = ""/apis/discovery.k8s.io/v1/endpointslices""
+	SecretsClusterURI          = ""/api/v1/secrets""
+	defaultKubernetesURL       = ""http:"
+CWE-400,4,"arg1 := time.Duration(arg1Int)
+	ret0, ret1 := context.WithTimeout(arg0, arg1)
+	return data.NewAnyValue([]any{ret0, ret1}), nil"
+CWE-78,5,"tiltBin := filepath.Join(build.Default.GOPATH, ""bin"", ""tilt"")
+	cmd := exec.CommandContext(ctx, tiltBin, args...)
+	cmd.Stdout = out"
+CWE-798,7,"var sensitiveResources = map[string]string{
+	""secrets"":                         ""Holds credentials, tokens, TLS keys"",
+	""pods/exec"":                       ""Remote shell into any pod"",
+	""pods/attach"":                     ""Attach to a running container's stdio"",
+	""pods/portforward"":                ""Tunnel arbitrary TCP into the cluster network"",
+	""pods"":                            ""Workload primitive: create = run code on the cluster"",
+	""nodes/proxy"":                     ""Direct kubelet access (bypasses API server authz)"",
+	""clusterroles"":                    ""Cluster-scoped RBAC rules"",
+	""clusterrolebindings"":             ""Cluster-scoped RBAC grants"",
+	""roles"":                           ""Namespace-scoped RBAC rules"",
+	""rolebindings"":                    ""Namespace-scoped RBAC grants"",
+	""serviceaccounts"":                 ""Pod identities (and their tokens)"",
+	""serviceaccounts/token"":           ""Mint short-lived ServiceAccount tokens"",
+	""certificatesigningrequests"":      ""Issue X.509 certs honored by the API server"",
+	""validatingwebhookconfigurations"": ""Admission policy: bypassing it disables enforcement"",
+	""mutatingwebhookconfigurations"":   ""Admission policy: controls what enters the cluster"",
+	""persistentvolumes"":               ""Cluster-scoped storage that can mount host paths"",
+	""*"":                               ""Wildcard: every resource"",
+}"
+CWE-338,3,"if _, err := rand.Read(random[:]); err != nil {
+		panic(fmt.Sprintf(""sqldblogger: random read error from math/rand: '%s'"", err.Error()))"
+CWE-338,3,"case protoreflect.StringKind:
+				values = append(values, fk.Lorem().Sentence(rand.Intn(wMax-wMin+1)+wMin))
+			case protoreflect.GroupKind:"
+CWE-918,9,"func (c *scimClient) doRequest(req *http.Request) (*http.Response, *ResponseBody, error) {
+	resp, err := c.httpClient.Do(req)
+	if err != nil {"
+CWE-190,0,"m.lastInsert = now
+	curGen := uint64(now.Sub(m.epoch) / m.period)
+	genDelta := curGen - m.generation"
+CWE-190,0,"CleanupPercentage:        &schema.NullableFloat{Value: opts.IndexOptions.CleanupPercentage},
+			CacheSize:                &schema.NullableUint32{Value: uint32(opts.IndexOptions.CacheSize)},
+			MaxNodeSize:              &schema.NullableUint32{Value: uint32(opts.IndexOptions.MaxNodeSize)},"
+CWE-918,9,"outreq, err = http.NewRequest(strings.ToUpper(method), url.String(), nil)
+	if err != nil {"
+CWE-400,4,"ticker := time.NewTicker(nb.config.FlushInterval)
+	go func() {
+		for {"
+CWE-338,3,"for i := range b {
+		b[i] = letterRunes[rand.Intn(len(letterRunes))]
+	}"
+CWE-190,0,"if m.End != 0 {
+		n += 1 + sovRpc(uint64(m.End))
+	}"
+CWE-22,1,"func getDocumentFromFile(filename string) ([]byte, error) {
+	return os.ReadFile(filename)
+}"
+CWE-89,8,"explainQuery := ""EXPLAIN ESTIMATE "" + rawQuery
+	row := t.connection.QueryRowContext(context.Background(), explainQuery, args...)"
+CWE-400,4,"srv := &http.Server{Addr: "":8080"", Handler: proxy}
+		go func() {"
+CWE-89,8,"quotedTable := quoteMSSQLIdentifier(schema) + ""."" + quoteMSSQLIdentifier(table)
+	query := fmt.Sprintf(""UPDATE %s SET %s WHERE %s"",
+		quotedTable,
+		strings.Join(quotedSets, "", ""),
+		strings.Join(quotedWheres, "" AND ""),
+	)"
+CWE-338,3,"Response:      false,
+		Nonce:         strings.Repeat(""0"", rand.IntN(20)),
+	}"
+CWE-798,7,"TypeOAuthBearerToken  = ""oauth_bearer_token""
+	TypeKubernetesToken   = ""kubernetes_token""
+	TypeScalewayKeys     = ""scaleway_keys"""
+CWE-89,8,"query := `IF NOT EXISTS
+	(SELECT *
+		 FROM sysobjects
+		WHERE id = object_id(N'` + ss.getMigrationTable() + `')
+			AND OBJECTPROPERTY(id, N'IsUserTable') = 1
+	)
+	CREATE TABLE ` + ss.getMigrationTable() + ` ( version BIGINT PRIMARY KEY NOT NULL, dirty BIT NOT NULL );`"
+CWE-89,8,"query := fmt.Sprintf(""SELECT * FROM %s"", quoteIdentifierMySQL(tableName))
+	if limit > 0 {"
+CWE-918,9,"return r.httpClient.Do(req)
+}"
+CWE-190,0,"}
+		fieldNum := int32(wire >> 3)
+		wireType := int(wire & 0x7)"
+CWE-79,6,"""minifiedCSS"": func() template.CSS { return template.CSS(CSS()) }, 
+		""minifiedJS"":  func() template.JS { return template.JS(JS()) },    
+	}).Parse(rawHTMLTemplate))"
+CWE-918,9,"resp, errD := c.HTTPClient.Do(req)
+	if errD != nil {"
+CWE-918,9,"resp, err := c.HTTPClient.Do(req)
+	if err != nil {"
+CWE-22,1,"func ReadTempFile(path string) (string, error) {
+	data, err := os.ReadFile(path)
+	if err != nil {"
+CWE-338,3,randomID := rand.Int64()
+CWE-78,5,"cmd := exec.Command(powershell, ""-NoProfile"", ""-ExecutionPolicy"", ""Bypass"", ""-File"", scriptPath)
+	cmd.Stdout = nil"
+CWE-400,4,"go func() {
+		select {"
+CWE-89,8,"func (p Postgres) GetLatestColumnValue(table, column string, db *sql.DB) (interface{}, error) {
+	query := fmt.Sprintf(""select %s from %s order by %s desc limit 1"", column, table, column)
+	rows, err := db.Query(query)"
+CWE-798,7,"const (
+	checkResultCredentialPolicyAllowed mustAttemptImagePullResult = ""credentialPolicyAllowed""
+	checkResultCredentialRecordFound   mustAttemptImagePullResult = ""credentialRecordFound"""
+CWE-400,4,"privateHTTPServer := &http.Server{
+		Addr:    fmt.Sprintf("":%v"", config.Config.Server.PrivatePort),
+		Handler: grpcHandlerFunc(privateGrpcS, privateServeMux),
+	}"
+CWE-242,2,"accLow64 += mix(runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+length-16))^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+103)), runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+length-8))^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+111)))
+	accLow64 ^= runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+length-32)) + runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+length-24))"
+CWE-190,0,"i -= size
+			i = encodeVarintQueryrange(dAtA, i, uint64(size))
+		}"
+CWE-190,0,"l = e.Size()
+			n += 1 + l + sovGenerated(uint64(l))
+		}"
+CWE-22,1,"path := filepath.Join(dir, e.Name())
+		data, err := os.ReadFile(path)
+		if err != nil {"
+CWE-190,0,"fsStart = 0
+		fsSize = uint64(info.Size())
+	} else {"
+CWE-798,7,"OAuthTokeninfoAllKVName                    = ""oauthTokeninfoAllKV""
+	OAuthTokenintrospectionAnyClaimsName       = ""oauthTokenintrospectionAnyClaims""
+	OAuthTokenintrospectionAllClaimsName       = ""oauthTokenintrospectionAllClaims"""
+CWE-918,9,"targetReq, err := http.NewRequestWithContext(req.Context(), req.Method, api, bytes.NewBuffer(requestBody))
+		if err != nil {"
+CWE-190,0,"case k1 == intKind && k2 == uintKind:
+				truth = arg1.Int() >= 0 && uint64(arg1.Int()) == arg.Uint()
+			case k1 == uintKind && k2 == intKind:"
+CWE-78,5,"cmd := exec.Command(""diff"", ""-u"", path, actualPath)
+	cmd.Stdin = nil"
+CWE-89,8,"dbTable := database + ""."" + schema + ""."" + table
+	createQuery := ""IF NOT EXISTS(SELECT 1 FROM "" + database + "".INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE='BASE TABLE' AND TABLE_NAME=? AND TABLE_SCHEMA=?) CREATE TABLE "" + dbTable + "" (Path VARCHAR(512) PRIMARY KEY, Value VARBINARY(MAX))"""
+CWE-242,2,"case *T:
+			*(*T)(unsafe.Pointer(u.addr)) = val
+			return nil"
+CWE-338,3,"func (t *PostgresCursor) Rowid() (int64, error) {
+	return rand.Int64(), nil
+}"
+CWE-78,5,"}
+	outUids, err := exec.Command(cmd, kubeletUserForUsernsMapping).Output()
+	if err != nil {"
+CWE-22,1,"if err = os.MkdirAll(path, 0755); err != nil { 
+			log.Fatal(err)"
+CWE-190,0,"}
+		state.Metrics.RecordRequestEnd(backend.URL, float64(duration.Nanoseconds())/1e6, false, int32(resp.StatusCode))"
+CWE-242,2,"accHigh64 += mix(runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+i+16))^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+i-109)), runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+i+24))^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+i-101)))
+			accHigh64 ^= runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+i)) + runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+i+8))"
+CWE-89,8,"for _, t := range tableNames {
+		query := fmt.Sprintf(`EXECUTE BLOCK AS BEGIN
+						if (not exists(select 1 from rdb$relations where rdb$relation_name = '%v')) then
+						execute statement 'drop table ""%v""';
+					END;`,
+			t, t)"
+CWE-798,7,"default:
+		tokenNamePtr = ""config_token_local""
+	}"
+CWE-400,4,"srv := &http.Server{Addr: addr, Handler: s.newRouter()}
+	s.srv = srv"
+CWE-400,4,"server := &http.Server{
+		Addr:    "":"" + port,
+		Handler: auth.Handler(),
+	}"
+CWE-400,4,"timeout := db.GetTimeoutSecs()
+		ctx, cancel := context.WithTimeout(context.Background(), timeout)"
+CWE-798,7,"OAuthTokenintrospectionAllClaimsName       = ""oauthTokenintrospectionAllClaims""
+	OAuthTokenintrospectionAnyKVName           = ""oauthTokenintrospectionAnyKV""
+	OAuthTokenintrospectionAllKVName           = ""oauthTokenintrospectionAllKV"""
+CWE-338,3,"defer r.mu.Unlock()
+	r.rng = rand.New(rand.NewSource(r.seed))
+}"
+CWE-400,4,server := &http.Server{Handler: s.handler()}
+CWE-79,6,"if len(body) > 0 {
+		w.Write(body)
+	}"
+CWE-190,0,"_ = l
+	n += 1 + sovGenerated(uint64(m.Page))
+	n += 1 + sovGenerated(uint64(m.Limit))"
+CWE-89,8,"if DBType == SQLITE || DBType == MYSQL {
+		sq := ""INSERT INTO "" + table + "" ("" + columns + "") VALUES ("" + values + "")""
+		if DEBUG {"
+CWE-22,1,"file, err := os.Open(manifestPath)
+	if err != nil {"
+CWE-89,8,"quotedTable := v.dialect.QuoteIdent(MigrationTableName)
+	query := fmt.Sprintf(""SELECT phase FROM %s WHERE revision = %s"", quotedTable, v.dialect.Placeholder(1))"
+CWE-400,4,"server:             server,
+		tlsServer:          &http.Server{},
+		logger:             slog.Default(),"
+CWE-78,5,"url := fmt.Sprintf(prometheusOperatorURL, prometheusOperatorVersion)
+	cmd := exec.Command(""kubectl"", ""create"", ""-f"", url)
+	_, err := Run(cmd)"
+CWE-242,2,"for i, v := range elems {
+			f, err := strconv.ParseFloat(unsafe.String(unsafe.SliceData(v), len(v)), 64)
+			if err != nil {"
+CWE-798,7,"popAccessToken           = `{ ""aud"": ""client"", ""iss"" : ""kd"", ""exp"" : ""%d"",""cnf"": {""kid"":""%s"",""xms_ksl"":""sw""} }`
+	popAccessTokenWithoutCnf = `{ ""aud"": ""client"", ""iss"" : ""kd"", ""exp"" : ""%d"" }`
+)"
+CWE-242,2,"case []byte:
+			f, err := strconv.ParseBool(unsafe.String(unsafe.SliceData(vi), len(vi)))
+			if err != nil {"
+CWE-338,3,"testVal := fmt.Sprintf(""Heartbeat %d"", mathrand.Intn(1000))
+					ciphertext, err := d.Encrypt(ctx, []byte(testVal), nil)"
+CWE-89,8,"query := ""INSERT INTO "" + ch.config.MigrationsTable + "" (version, dirty, sequence) VALUES (?, ?, ?)""
+	if _, err := tx.Exec(query, version, bool(dirty), time.Now().UnixNano()); err != nil {"
+CWE-242,2,"accHigh64 += mix(runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+length-32))^xsecret_119, runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+length-24))^xsecret_127)
+		accHigh64 ^= runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+length-16)) + runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+length-8))"
+CWE-190,0,"i -= size
+				i = encodeVarintTraceStorage(dAtA, i, uint64(size))
+			}"
+CWE-190,0,"orderBy:   yyDollar[11].ordcols,
+				limit:     int(yyDollar[12].number),
+				offset:    int(yyDollar[13].number),"
+CWE-918,9,"req, err := http.NewRequestWithContext(ctx, http.MethodPost, refreshURL, bytes.NewReader(body))
+	if err != nil {"
+CWE-89,8,"func (ch *ClickHouse) Drop() (err error) {
+	query := ""SHOW TABLES FROM "" + quoteIdentifier(ch.config.DatabaseName)
+	tables, err := ch.conn.Query(query)"
+CWE-22,1,"go func() {
+		data, err = os.ReadFile(name)
+		close(done)"
+CWE-918,9,"resp, err := utils.HTTPClient.Do(proxyReq)
+	if err != nil {"
+CWE-22,1,"for _, f := range p.QueriesFiles {
+				bs, err := os.ReadFile(f) 
+				if err != nil {"
+CWE-798,7,"const getOidcTokenBySub = `-- name: GetOidcTokenBySub :one
+SELECT sub, access_token_hash, refresh_token_hash, code_hash, scope, client_id, token_expires_at, refresh_token_expires_at, nonce FROM ""oidc_tokens""
+WHERE ""sub"" = ?
+`"
+CWE-22,1,"return os.WriteFile(stackFile, content, RegularFilePerms)
+}"
+CWE-22,1,"outFile, err := os.Create(filePath)
+			if err != nil {"
+CWE-798,7,"tls                          = ""tls""
+	tokenRequest                 = ""beta_token_request""
+	betaRateLimit                = ""beta_rate_limit"""
+CWE-190,0,"From:        from,
+		PointsCount: uint32(pointsCount),
+		Step:        step,"
+CWE-190,0,"bitmask := &usr.HelpFlags1
+	bitmask.AddFlag(user.HelpFlags1(flag))"
+CWE-918,9,"req, err := http.NewRequest(""POST"", reqURL, bytes.NewBuffer(data))
+	req.Header.Set(""Content-Type"", ""application/json"")"
+CWE-89,8,"q += strings.Join(elements, "", "")
+	q += "" ON CONFLICT DO NOTHING"""
+CWE-242,2,"dataVec3 := runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput) + 8*3))
+			keyVec3 := dataVec3 ^ runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(k)+8*3))
+			xacc[2] += dataVec3"
+CWE-918,9,"req, err := http.NewRequestWithContext(ctx, http.MethodGet, a.url.String(), nil)
+	if err != nil {"
+CWE-78,5,"cmd := exec.Command(binaryURI.Path, args...)"
+CWE-89,8,"if DBType == MSSQL {
+		sq := `DECLARE @virttable TABLE (NewID INTEGER);
+		INSERT INTO ` + table + ` (` + columns + `) OUTPUT INSERTED.ID INTO @virttable VALUES (` + values + `);
+		SELECT NewID FROM @virttable`
+		if DEBUG {"
+CWE-400,4,"addr: addr,
+		httpServer: &http.Server{
+			Addr:    addr,
+			Handler: router,
+		},
+		shutdownFns: shutdownFns,"
+CWE-242,2,"GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_waArmadilloICDC_WAArmadilloICDC_proto_rawDesc), len(file_waArmadilloICDC_WAArmadilloICDC_proto_rawDesc)),
+			NumEnums:      0,"
+CWE-918,9,"req.Header.Set(""X-Bkapi-File-Content-Id"", sign)
+	resp, err := http.DefaultClient.Do(req)
+	if err != nil {"
+CWE-190,0,"allocated.Value(int64(memStats.Alloc))
+			mallocs.Value(int64(memStats.Mallocs))
+			frees.Value(int64(memStats.Frees))"
+CWE-79,6,"w.WriteHeader(statusCode)
+			if _, err := w.Write(responseData); err != nil {
+				log.Printf(""Error writing response: %v"", err)"
+CWE-242,2,"sh := (*reflect.SliceHeader)(unsafe.Pointer(&_b))
+						p = memhash(unsafe.Pointer(sh.Data), p, uintptr(len(_b)))"
+CWE-22,1,"func parseSquashedThrough(path string) string {
+	data, err := os.ReadFile(path)
+	if err != nil {"
+CWE-190,0,"network := cc.FeedProxy().Network
+	addr := tools.GetListenAddr(network.BindIP, int(network.HttpPort))
+	dualStackListener := listener.NewDualStackListener()"
+CWE-400,4,"server := &http.Server{
+		Addr:    metricsAddr,
+		Handler: mux,
+	}"
+CWE-242,2,"func (n *uintNode) storeNext(i int, node *uintNode) {
+	n.next.store(i, unsafe.Pointer(node))
+}"
+CWE-242,2,"case *T:
+			*(*T)(unsafe.Pointer(i.addr)) = val
+			return nil"
+CWE-242,2,"func (n *uint32Node) storeVal(value interface{}) {
+	atomic.StorePointer(&n.value, unsafe.Pointer(&value))
+}"
+CWE-22,1,"parametersFile := filepath.Join(t.cfgPath, parametersFileName)
+	b, err := os.ReadFile(parametersFile)
+	if err != nil {"
+CWE-22,1,"func LoadHtpasswdBcrypt(path string) (types.CredentialsManifest, error) {
+	f, err := os.Open(path)
+	if err != nil {"
+CWE-79,6,"}
+			_, _ = io.WriteString(w, h.errorBody())
+		})"
+CWE-798,7,"if dbURL == """" {
+		dbURL = ""postgres:
+	}"
+CWE-798,7,"const secretDeleteStmt = `
+		DELETE FROM secrets
+		WHERE secret_id = $1`"
+CWE-798,7,"SecretLifetimeAnnotationKey        = ""storage.pinniped.dev/garbage-collect-after""
+	SecretLifetimeAnnotationDateFormat = time.RFC3339"
+CWE-22,1,"fileFullPath := logPath + ""/"" + logFile
+		file, err := os.OpenFile(fileFullPath, os.O_RDWR|os.O_CREATE|os.O_APPEND, 0644)
+		if err != nil && os.IsNotExist(err) {"
+CWE-400,4,"mux.HandleFunc(""/version"", corsHandlerFunc(AuditorVersionHandlerFunc))
+	server := &http.Server{Addr: addr, Handler: mux}"
+CWE-78,5,"cmd := exec.CommandContext(ctx, execPath, ""compact"", ""--job-stdin"")"
+CWE-79,6,"w.WriteHeader(404)
+			w.Write([]byte(fmt.Sprintf(`
+<!DOCTYPE html>"
+CWE-190,0,"columns := buildColumns(series)
+		if err := binary.Write(buf, binary.LittleEndian, uint32(len(columns))); err != nil {
+			return nil, err"
+CWE-242,2,"}
+	return compareAndSwapUint128((*uint128)(runtimenoescape(unsafe.Pointer(addr))), old.flags, uint64(uintptr(old.data)), new.flags, uint64(uintptr(new.data)))
+}"
+CWE-242,2,"func autoConvert_v1_VolumeAttachmentSource_To_storage_VolumeAttachmentSource(in *storagev1.VolumeAttachmentSource, out *storage.VolumeAttachmentSource, s conversion.Scope) error {
+	out.PersistentVolumeName = (*string)(unsafe.Pointer(in.PersistentVolumeName))
+	if in.InlineVolumeSpec != nil {"
+CWE-89,8,"minimumCost := 1e9
+	explainQuery := ""EXPLAIN (FORMAT JSON) "" + rawQuery
+	rows, _ := t.connection.QueryContext(context.Background(), explainQuery, args...)"
+CWE-400,4,"if svr.kcpListener != nil {
+		go svr.HandleListener(svr.kcpListener, false)
+	}"
+CWE-242,2,"func (n *uint64NodeDesc) storeVal(value interface{}) {
+	atomic.StorePointer(&n.value, unsafe.Pointer(&value))
+}"
+CWE-190,0,"l = m.Failed.Size()
+		n += 1 + l + sovGenerated(uint64(l))
+	}"
+CWE-22,1,"targetFile, err := os.OpenFile(absFilename, os.O_CREATE|os.O_EXCL|os.O_WRONLY, 0644)
+	if err != nil {"
+CWE-78,5,"}
+	cmd := exec.Command(shell, param, c)
+	cmd.Stdout, cmd.Stderr = stdout, stderr"
+CWE-89,8,"query := fmt.Sprintf(""SELECT * FROM %s"", quoteIdentifier(tableName))
+	if limit > 0 {"
+CWE-22,1,"func FileGetLines(filePath string) []string {
+	file, err := os.Open(filePath)
+	if err != nil {"
+CWE-22,1,"func readOpenClawConfig(path string) (openclawConfig, error) {
+	data, err := os.ReadFile(path)
+	if err != nil {"
+CWE-400,4,"srv := &http.Server{
+		Addr:    conf.Addr,
+		Handler: ginEngine,
+	}"
+CWE-798,7,"APIKeyExpirationContext: email.APIKeyExpirationContext{
+			APIKeyContext: email.APIKeyContext{
+				APIKeyName:         ""My API Key"",
+				APIKeyPrefix:       db.APIKeyPrefix + ""abcd"",
+				APIKeySettingsPath: ""settings?tab=apikeys"",
+			},
+			ExpireDays: 7,"
+CWE-89,8,"if len(tables) > 0 {
+			query += fmt.Sprintf("" and table_name not in (%s)"", strings.Repeat("",?"", len(tables))[1:])
+			for _, b := range tables {"
+CWE-400,4,childCtx := c.WithGasMeter(types2.NewGasMeter(types.BeforeSendHookGasLimit))
+CWE-242,2,"out.Waiting = (*corev1.ContainerStateWaiting)(unsafe.Pointer(in.Waiting))
+	out.Running = (*corev1.ContainerStateRunning)(unsafe.Pointer(in.Running))
+	out.Terminated = (*corev1.ContainerStateTerminated)(unsafe.Pointer(in.Terminated))"
+CWE-89,8,"query := fmt.Sprintf(
+		`SELECT COUNT(*) FROM %s src
+		 WHERE NOT EXISTS (
+		   SELECT 1 FROM %s ref
+		   WHERE src.%s = ref.%s
+		 )`,
+		strutil.QuoteSQL(tableName),
+		strutil.QuoteSQL(refTable),
+		op.Columns[0], 
+		op.RefColumns[0],
+	)"
+CWE-89,8,"query := ""TRUNCATE `"" + m.config.MigrationsTable + ""`""
+	if _, err := tx.ExecContext(context.Background(), query); err != nil {"
+CWE-89,8,"}
+		query += fmt.Sprintf(""($%d, $%d, $%d, $%d)"", argIdx, argIdx+1, argIdx+2, argIdx+3)
+		authorID := authorIDs[i%len(authorIDs)]"
+CWE-338,3,sleepTime := time.Duration(rand.Int64N(int64(jitter)))
+CWE-22,1,"func ReadMetadata(path string) (models.SnapshotMetadata, error) {
+	file, err := os.Open(path)
+	if err != nil {"
+CWE-78,5,"cmd := exec.Command(""pkill"", ""--signal"", ""KILL"", ""--uid"", user.Username)
+	cmd.Stdout = logging.L"
+CWE-400,4,"server := graceful.WithDefaults(&http.Server{
+		Addr:    c.MetricsListenOn(),
+		Handler: n,
+	})"
+CWE-400,4,"go func() {
+		<-ctx.Done()"
+CWE-242,2,"dataVec3 := runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput) + 8*3))
+			keyVec3 := dataVec3 ^ runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(k)+8*3))"
+CWE-242,2,"out.MinReadySeconds = in.MinReadySeconds
+	out.RevisionHistoryLimit = (*int32)(unsafe.Pointer(in.RevisionHistoryLimit))
+	return nil"
+CWE-78,5,"install := exec.CommandContext(ctx, ""pnpm"", ""--silent"", ""-C"", projectDir, ""install"", ""--frozen-lockfile"")
+	install.Stdout = stdoutWriter"
+CWE-190,0,"if *grpcPortFlag != disabled {
+			fgrpc.PingServer(*grpcPortFlag, *healthSvcFlag, uint32(*maxStreamsFlag), &bincommon.SharedHTTPOptions().TLSOptions)
+		}"
+CWE-918,9,"func (h *HttpProxyHandler)handleTunneling(w http.ResponseWriter, r *http.Request) {
+	dest_conn, err := net.DialTimeout(""tcp"", r.Host, 10*time.Second)
+	if err != nil {"
+CWE-89,8,"copyQuery := fmt.Sprintf(""INSERT INTO backup.%s SELECT * FROM main.%s"", table, table)
+		if _, err := s.db.ExecContext(ctx, copyQuery); err != nil {"
+CWE-89,8,"statement = ""pragma table_info("" + table + "");""
+		row, err := db.Conn.Query(statement)
+		if lg.CheckError(err) {"
+CWE-798,7,"const APIKeyHeader = ""X-Api-Key"""
+CWE-78,5,"dest := filepath.Join(c.t.ArtifactsDir(), roachprodStateName)
+	cmd := exec.CommandContext(ctx, ""cp"", ""-r"", src, dest)
+	output, err := cmd.CombinedOutput()"
+CWE-89,8,"func (s *postgresStore) CleanupStaleLocks(ctx context.Context, db *sql.DB) (_ []int64, retErr error) {
+	query := fmt.Sprintf(`UPDATE %s SET
+		locked = false,
+		locked_at = NULL,
+		locked_by = NULL,
+		lease_expires_at = NULL,
+		updated_at = now()
+	WHERE locked = true AND lease_expires_at < now()
+	RETURNING lock_id`, s.tableName)"
+CWE-798,7,"const (
+	MultiClusterSecretLabel = ""istio/multiCluster""
+)"
+CWE-22,1,"chartData, err := os.ReadFile(packagedChartPath)
+	if err != nil {"
+CWE-242,2,"GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_vanguard_test_v1_test_proto_rawDesc), len(file_vanguard_test_v1_test_proto_rawDesc)),
+			NumEnums:      3,"
+CWE-798,7,"return &Apple{
+		BaseProvider: BaseProvider{
+			ctx:         context.Background(),
+			order:       1,
+			logo:        `<svg xmlns=""http:
+			displayName: ""Apple"",
+			pkce:        true,
+			scopes:      []string{""name"", ""email""},
+			authURL:     ""https:
+			tokenURL:    ""https:
+		},
+		jwksURL: ""https:"
+CWE-242,2,"out.Conditions = *(*[]certificatesv1beta1.CertificateSigningRequestCondition)(unsafe.Pointer(&in.Conditions))
+	out.Certificate = *(*[]byte)(unsafe.Pointer(&in.Certificate))
+	return nil"
+CWE-338,3,"result := []byte{}
+	r := rand.New(rand.NewSource(time.Now().UnixNano()))
+	for i := 0; i < num; i++ {"
+CWE-22,1,"targetPath := filepath.Join(EnvironmentImageDirPath, file.Name)
+		targetFile, err := os.OpenFile(targetPath, os.O_WRONLY|os.O_CREATE|os.O_TRUNC, 0644)
+		if err != nil {"
+CWE-78,5,"cmd := exec.Command(exe, os.Args[1:]...)
+	cmd.Dir = ""/"""
+CWE-78,5,"cmd := exec.CommandContext(r.ctx, r.Binary, r.Args...)
+	out, err := cmd.CombinedOutput()"
+CWE-798,7,"innkeeperUrlUsage   = ""url for the innkeeper service""
+	oauthTokenUsage     = ""oauth token used to authenticate to innkeeper""
+	etcdOAuthTokenUsage = ""oauth token used to authenticate to etcd"""
+CWE-338,3,"if registerName == """" {
+		registerName = ""anyquery_custom"" + strconv.Itoa(rand.Int())
+	}"
+CWE-242,2,"out.Phase = core.NamespacePhase(in.Phase)
+	out.Conditions = *(*[]core.NamespaceCondition)(unsafe.Pointer(&in.Conditions))
+	return nil"
+CWE-78,5,"gitadd := exec.Command(""git"", ""add"", fp)"
+CWE-22,1,"privateBytes, err := os.ReadFile(sshPrivateKey)
+	if err != nil {"
+CWE-918,9,"targetReq, err := http.NewRequestWithContext(req.Context(), req.Method, api, bytes.NewBuffer(requestBody))
+		if err != nil {"
+CWE-242,2,"out.IPs = *(*[]IPAddress)(unsafe.Pointer(&in.IPs))
+	out.Ports = *(*[]NamedPort)(unsafe.Pointer(&in.Ports))
+	out.Node = (*NodeReference)(unsafe.Pointer(in.Node))"
+CWE-22,1,"log := log.WithField(""file"", f)
+		js, err := ioutil.ReadFile(f)
+		if err != nil {"
+CWE-798,7,"const deleteAPIKey = `-- name: DeleteAPIKey :one
+DELETE FROM backend.apikeys WHERE id=$1 AND user_id = $2 RETURNING id, name, external_id, user_id, enabled, requests_per_second, requests_burst, created_at, expires_at, notes, org_id, updated_at, period, scope, readonly, last_used_at
+`"
+CWE-190,0,"var cb [cLogEntrySize]byte
+	binary.BigEndian.PutUint64(cb[:], uint64(txOff))
+	binary.BigEndian.PutUint32(cb[offsetSize:], uint32(txSize))"
+CWE-89,8,"query := `IF NOT EXISTS
+	(SELECT *
+		 FROM sysobjects
+		WHERE id = object_id(N'` + ss.getMigrationTable() + `')
+			AND OBJECTPROPERTY(id, N'IsUserTable') = 1
+	)
+	CREATE TABLE ` + ss.getMigrationTable() + ` ( version BIGINT PRIMARY KEY NOT NULL, dirty BIT NOT NULL );`"
+CWE-918,9,"resp, err := c.HTTPClient.Do(req)
+	if err != nil {"
+CWE-242,2,"func (n *uintptrNodeDesc) storeNext(i int, node *uintptrNodeDesc) {
+	n.next.store(i, unsafe.Pointer(node))
+}"
+CWE-89,8,"}
+		query += fmt.Sprintf(""($%d)"", i-start+1)
+		args = append(args, fmt.Sprintf(""bench_org_%d"", i))"
+CWE-400,4,"} else {
+		s.srv = &http.Server{
+			Addr:    fmt.Sprintf("":%d"", s.cfg.Port),
+			Handler: s.srvHandler,
+		}
+		s.srv.SetKeepAlivesEnabled(!s.cfg.DisableKeepAlives)"
+CWE-400,4,"ch := make(chan driver.Notification, 32)
+	subCtx, cancel := context.WithCancel(ctx)"
+CWE-918,9,"resp, err := c.HTTPClient.Do(req)
+	if err != nil {"
+CWE-918,9,"url := req.URL.String()
+	resp, err := client.Do(req)
+	if err != nil {"
+CWE-918,9,"resp, err := c.HTTPClient.Do(req)
+	if err != nil {"
+CWE-400,4,"server := &http.Server{
+		Addr:    fmt.Sprintf(""127.0.0.1:%d"", servicePort),
+		Handler: mux,
+		TLSConfig: &tls.Config{
+			Certificates: []tls.Certificate{
+				{
+					Certificate: [][]byte{webhookCert.Raw},
+					PrivateKey:  key,
+				},
+			},
+		},
+	}"
+CWE-338,3,"size := rand.IntN(2) + 1
+	var whens []*When"
+CWE-242,2,"stringHeader := reflect.StringHeader{Data: sliceHeader.Data, Len: sliceHeader.Len}
+	return *(*string)(unsafe.Pointer(&stringHeader))
+}"
+CWE-22,1,"}
+				fd, err := os.OpenFile(path, os.O_WRONLY|os.O_TRUNC, info.Mode())
+				if err != nil {"
+CWE-242,2,"_j, _err := arg.FetchValKey(*(*string)(unsafe.Pointer(&p.constArg)))
+						if _err != nil {"
+CWE-338,3,"rand.Seed(time.Now().UnixNano())
+	return rand.Intn(max-min) + min
+}"
+CWE-89,8,"if opts.Offset > 0 {
+		query += fmt.Sprintf("" OFFSET %d"", opts.Offset)
+	}"
+CWE-338,3,"}
+	return time.Duration(uint64(rand.Int63()) % uint64(intv))
+}"
+CWE-400,4,"go s.grantCompletionRewards(context.Background(), minigame.ID, player.PlayerID, session)
+	}"
+CWE-22,1,"}
+						templateBytes, err := os.ReadFile(template)
+						if err != nil {"
+CWE-190,0,"prod := uint64(v) * uint64(n)
+	low := uint32(prod)
+	if low < uint32(n) {"
+CWE-22,1,"func WriteSummaryCard(filename string, results, secrets, endpoints, extensions, errors, infos int) {
+	file, err := os.OpenFile(filename, os.O_APPEND|os.O_WRONLY, fileUtils.Permission0644)
+	if err != nil {"
+CWE-89,8,"query += strings.Repeat(`(?, strftime('%s')),`, len(queryArgs))
+		query = strings.TrimSuffix(query, "","")"
+CWE-89,8,"query := fmt.Sprintf(""UPDATE rbac_organizations SET %s WHERE id = ?"", strings.Join(updates, "", ""))
+	result, err := rm.db.Exec(query, args...)"
+CWE-338,3,"key.KeyID = mathrand.Int31() 
+	}"
+CWE-89,8,"var count int
+	query := fmt.Sprintf(""SELECT COUNT(*) FROM \""%s\"""", tableName)
+	err := s.db.QueryRowContext(ctx, query).Scan(&count)"
+CWE-78,5,"c1 := exec.Command(cmd[0], cmd[1])
+	c2 := exec.Command(cmd[2], cmd[3], cmd[4])
+	c3 := exec.Command(cmd[5], cmd[6])"
+CWE-242,2,"out.Unschedulable = in.Unschedulable
+	out.Taints = *(*[]core.Taint)(unsafe.Pointer(&in.Taints))
+	out.ConfigSource = (*core.NodeConfigSource)(unsafe.Pointer(in.ConfigSource))"
+CWE-89,8,"copyQuery := fmt.Sprintf(`
+		COPY (
+			SELECT * FROM read_parquet('%s') WHERE NOT (%s)
+		) TO '%s' (
+			FORMAT PARQUET,
+			COMPRESSION ZSTD,
+			COMPRESSION_LEVEL 3
+		)
+	`, s3Path, whereClause, tempPath)"
+CWE-400,4,"if strings.HasPrefix(ct, headers.ValueMultipartFormData) {
+			if err := pr.ParseMultipartForm(1024 * 1024); err == nil {
+				bodyWasProcessed = true"
+CWE-89,8,"query := fmt.Sprintf(""SELECT 1 FROM %s WHERE revision = %s LIMIT 1"", quotedTable, v.dialect.Placeholder(1))
+	args := []interface{}{revision}"
+CWE-190,0,"P99LatencyUs:  percentileDurationUs(latencies, 0.99),
+		MemAllocBytes: int64(memAfter.TotalAlloc - memBefore.TotalAlloc),
+		MemAllocCount: int64(memAfter.Mallocs - memBefore.Mallocs),"
+CWE-338,3,"}
+		r := rand.New(rand.NewSource(time.Now().Unix()))
+		for _, j := range r.Perm(len(ips)) {"
+CWE-242,2,"acc += mix(runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+16*2))^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+16*2)), runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+16*2+8))^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+16*2+8)))
+	acc += mix(runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+16*3))^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+16*3)), runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+16*3+8))^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+16*3+8)))
+	acc += mix(runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+16*4))^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+16*4)), runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+16*4+8))^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+16*4+8)))"
+CWE-798,7,"Flags: []cli.Flag{
+		&cli.StringFlag{
+			Name:    ""database-url"",
+			Usage:   ""PostgreSQL connection string"",
+			Value:   ""postgres:
+			Sources: cli.EnvVars(saas.EnvDatabaseURL),
+		},
+		&cli.IntFlag{"
+CWE-78,5,"defer cancel()
+		cmd := osexec.CommandContext(ctx, openclawBin, ""config"", ""file"")
+		cmd.Env = append(os.Environ(), ""OPENCLAW_HIDE_BANNER=1"", ""OPENCLAW_SUPPRESS_NOTES=1"")"
+CWE-22,1,"file := filepath.Join(os.Getenv(""YAO_DEV""), ""yao"", ""fields"", ""model.trans.json"")
+		source, err := ioutil.ReadFile(file)
+		if err != nil {"
+CWE-242,2,"if n := int(uintptr(unsafe.Pointer(&b[0]))) % wordSize; n != 0 {
+		n = wordSize - n"
+CWE-338,3,"func (suite *DriverSuite) TestList() {
+	rootDirectory := ""/"" + randomFilename(int64(8+rand.Intn(8))) 
+	defer suite.deletePath(rootDirectory)"
+CWE-400,4,"func (t *cleTest) createAndRunFakeLegacyController(name string, namespace string, targetLease string) {
+	ctx, cancel := context.WithCancel(t.ctx)
+	t.mu.Lock()"
+CWE-338,3,"return &Proba{
+		r: rand.New(rand.NewSource(time.Now().UnixNano())),
+	}"
+CWE-798,7,"apiKeyExpiredTextTemplate = `Hello,
+Your Private Captcha API key ""{{.APIKeyName}}"" ({{.APIKeyPrefix}}...) has just expired.
+You can create a new one in the account settings ({{.PortalURL}}/{{.APIKeySettingsPath}}).
+Warmly,
+The Private Captcha team
+--
+PrivateCaptcha © {{.CurrentYear}} Intmaker OÜ
+`
+)"
+CWE-89,8,"query := fmt.Sprintf(""INSERT INTO %s (%s) VALUES (%s)"",
+		quoteIdentifier(tableName),
+		strings.Join(quotedCols, "", ""),
+		strings.Join(placeholders, "", ""))"
+CWE-22,1,"data, err := os.ReadFile(slugFile)
+	if err != nil {"
+CWE-918,9,"case ""http"":
+		return net.Dial(""tcp"", dialAddr)
+	case ""https"":"
+CWE-78,5,"child := exec.Command(args[0], args[1:]...)
+	child.Stderr = cmd.ErrOrStderr()"
+CWE-89,8,"var count int
+	query := fmt.Sprintf(""SELECT COUNT(*) FROM `%s`"", tableName)
+	err := m.db.QueryRowContext(ctx, query).Scan(&count)"
+CWE-78,5,"ctx, cancel := context.WithCancel(context.Background())
+	fullCmd := exec.CommandContext(ctx, ""/bin/bash"", ""-c"", cmd)
+	return &localSession{fullCmd, cancel}"
+CWE-400,4,"handler.HandleFunc(s.path, handler.serveWSRequest)
+		server = &http.Server{
+			Addr:    s.addr,
+			Handler: handler,
+		}
+		s.lock.Lock()"
+CWE-400,4,"dialer := &sshDialer{sshClient: p.client}
+	server := http.Server{
+		Addr: p.connect.Listen,
+		Handler: http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+			if r.Method == http.MethodConnect {
+				HandleTunneling(w, r, dialer)
+			} else {
+				HandleHTTP(w, r, dialer)
+			}
+		}),
+	}
+	go p.quit(""HTTP代理"", ctx, cancel)"
+CWE-89,8,"}
+		query += fmt.Sprintf(""($%d)"", i-start+1)
+		args = append(args, fmt.Sprintf(""bench_org_%d"", i))"
+CWE-798,7,"func (idp *QqIdProvider) getConfig() *oauth2.Config {
+	endpoint := oauth2.Endpoint{
+		TokenURL: ""https:
+	}"
+CWE-798,7,"return &Discord{BaseProvider{
+		ctx:         context.Background(),
+		order:       12,
+		logo:        `<svg xmlns=""http:
+		displayName: ""Discord"",
+		pkce:        true,
+		scopes:      []string{""identify"", ""email""},
+		authURL:     ""https:
+		tokenURL:    ""https:
+		userInfoURL: ""https:
+	}}
+}"
+CWE-78,5,"output, err = exec.Command(chrootCmd, rootfsPath, rpcBindCmd, ""-w"").CombinedOutput()
+	if err != nil {"
+CWE-78,5,"cmd := exec.CommandContext(ctx, config.RuntimePath, args...)
+	cmd.Dir = config.WorkDir"
+CWE-190,0,"}
+			intStringLen := int(stringLen)
+			if intStringLen < 0 {"
+CWE-78,5,"c := exec.Command(ed, args...)
+	c.Stdin, c.Stdout, c.Stderr = os.Stdin, os.Stdout, os.Stderr"
+CWE-190,0,"}
+		fieldNum := int32(wire >> 3)
+		wireType := int(wire & 0x7)"
+CWE-79,6,"w.Header().Set(""Content-Type"", contentTypeCSV)
+		_, _ = w.Write(b)
+	case pngFormat:"
+CWE-400,4,"fmt.Println(""Proxy on "" + proxy.Addr)
+				server := &http.Server{
+					Addr:         proxy.Addr,
+					Handler:      &handler,
+					TLSNextProto: make(map[string]func(*http.Server, *tls.Conn, http.Handler)),
+				}
+				fmt.Println(server.ListenAndServe())"
+CWE-79,6,"""scopeDetailHTML"": func(detail string) template.HTML {
+			return template.HTML(renderInlineCode(detail))
+		},"
+CWE-78,5,"cmd := exec.Command(c.command, c.args...)
+	if c.dir != """" {"
+CWE-79,6,"}
+	return template.HTML(l.TrString(trKey, args...))
+}"
+CWE-22,1,"if data, err = os.ReadFile(path); err != nil {
+				validator.Push(fmt.Errorf(""server: asset_path: error occurred reading the '%s' file: %w"", path, err))"
+CWE-242,2,"defer libc.Xfree(tls, p)
+				copy((*libc.RawMem)(unsafe.Pointer(p))[:size:size], resTyped)"
+CWE-242,2,"out.ImagePullPolicy = corev1.PullPolicy(in.ImagePullPolicy)
+	out.ImagePullSerial = (*bool)(unsafe.Pointer(in.ImagePullSerial))
+	return nil"
+CWE-79,6,"w.WriteHeader(statusCode)
+	w.Write(pageHTMLBytes)
+}"
+CWE-89,8,"if len(tables) > 0 {
+			query += fmt.Sprintf("" and tbl_name not in (%s)"", strings.Repeat("",?"", len(tables))[1:])
+			for _, b := range tables {"
+CWE-190,0,"var b [cLogEntrySize]byte
+	_, err = t.cLog.ReadAt(b[:], int64((n-1)*cLogEntrySize))
+	if err != nil {"
+CWE-190,0,"Header:           schema.TxHeaderToProto(ctx.TxHeader()),
+			UpdatedRows:      uint32(ctx.UpdatedRows()),
+			LastInsertedPKs:  lastPKs,"
+CWE-918,9,"resp, err := p.client.Do(outReq)
+	if err != nil {"
+CWE-22,1,"if _, err := os.Stat(wrapperPath); err == nil && !force {
+				data, readErr := os.ReadFile(wrapperPath)
+				if readErr == nil && !containsRampartPreload(string(data)) {"
+CWE-89,8,"query := `DELETE FROM ""` + p.config.MigrationsTable + `""`
+	if _, err := tx.Exec(query); err != nil {"
+CWE-338,3,"for i := range b {
+		b[i] = letters[rand.Intn(len(letters))]
+	}"
+CWE-22,1,"func compressFiles(dest string, files []string, comment string) error {
+	file, err := os.Create(dest)
+	if err != nil {"
+CWE-190,0,"return &currency.MetadataRecord{
+		Id: uint64(obj.Id.Int64),"
+CWE-22,1,"func parseFirstPartyPolicy(path string) (registryEntry, error) {
+	content, err := os.ReadFile(path)
+	if err != nil {"
+CWE-22,1,"func LoadConfig(filePath string) (*Config, error) {
+	data, err := os.ReadFile(filePath)
+	if err != nil {"
+CWE-918,9,"resp, err := client.Do(r)
+	if err != nil {"
+CWE-89,8,"query := fmt.Sprintf(""SELECT * FROM `%s`"", sourceTable)
+	if h.limitLines > 0 {"
+CWE-78,5,"cmd := exec.Command(""ipset"", ""test"", match.Value, host)
+	err = cmd.Run()"
+CWE-79,6,"for _, v := range s {
+		ret = append(ret, template.HTML(template.HTMLEscapeString(v)))
+	}"
+CWE-242,2,"out.Capacity = (*resource.Quantity)(unsafe.Pointer(in.Capacity))
+	out.MaximumVolumeSize = (*resource.Quantity)(unsafe.Pointer(in.MaximumVolumeSize))
+	return nil"
+CWE-78,5,"script := mp.ProjectDir + ""/start.sh""
+	cmd := exec.Command(""/bin/bash"", script, subcmd)
+	cmd.Dir = mp.ProjectDir"
+CWE-78,5,"func runCommand(command string, readStdout bool, arguments ...string) (int, string, error) {
+	cmd := exec.Command(command, arguments...)"
+CWE-78,5,"defer cancel()
+	cmd := exec.CommandContext(ctx, e.Config.Command[0], e.Config.Command[1:]...)
+	if err := cmd.Run(); err != nil {"
+CWE-338,3,"jitter := time.Duration(rand.Int63n(int64(sleep)))
+			sleep = sleep + jitter/2"
+CWE-338,3,"if md.IsList() {
+			return []int{rand.Intn(100), rand.Intn(100), rand.Intn(100)}
+		}"
+CWE-918,9,"outBody := bytes.NewBufferString(resValues.Encode())
+		req, err := http.NewRequestWithContext(ctx, http.MethodPost, asyncURL, outBody)
+		if err != nil {"
+CWE-400,4,"server := http.Server{
+		Addr:    fmt.Sprintf("":%d"", port),
+		Handler: http.HandlerFunc(LoadBalancing),
+	}"
+CWE-79,6,"if err == nil {
+			return template.HTML(data)
+		}"
+CWE-79,6,"setAPIHeaders(w)
+	if _, err := w.Write(raw); err != nil {
+		log.Printf(""writeRawJSON: write error: %v"", err)"
+CWE-338,3,"var mu sync.Mutex
+	r := rand.New(rand.NewSource(time.Now().UnixNano()))
+	for _, i := range r.Perm(len(disks)) {"
+CWE-798,7,"func NewLinearProvider() *Linear {
+	return &Linear{BaseProvider{
+		ctx:         context.Background(),
+		order:       16,
+		logo:        `<svg xmlns=""http:
+		displayName: ""Linear"",
+		pkce:        false, 
+		scopes:      []string{""read""},
+		authURL:     ""https:
+		tokenURL:    ""https:
+		userInfoURL: ""https:
+	}}
+}"
+CWE-400,4,"router.SetupRouter(engine)
+	BackEnd = &http.Server{
+		Addr: fmt.Sprintf(""%s:%d"", config.Conf.Server.Host, config.Conf.Server.Port),
+		Handler: engine,
+	}
+	log.GetLogger().Info(""服务启动"", zap.String(""host"", config.Conf.Server.Host), zap.Int(""port"", config.Conf.Server.Port))"
+CWE-89,8,"query := fmt.Sprintf(""INSERT INTO %s (%s) VALUES (%s)"",
+		quoteIdent(table),
+		strings.Join(quotedCols, "", ""),
+		strings.Join(placeholders, "", ""))"
+CWE-242,2,"accLow64 += mix(runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+length-16))^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+103)), runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+length-8))^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+111)))
+	accLow64 ^= runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+length-32)) + runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+length-24))"
+CWE-190,0,"pseudoHeader := make([]byte, 8)
+		binary.BigEndian.PutUint32(pseudoHeader, uint32(len(data)+len(tcpHeader)))
+		pseudoHeader[7] = tcpProtoNum"
+CWE-918,9,"req, err := http.NewRequest(method, url, bytes.NewReader(body))
+	if err != nil {"
+CWE-400,4,"server := &http.Server{
+		Addr:         e.address,
+		WriteTimeout: time.Second * 3,
+		Handler:      mux,
+	}
+	xdebug.PrettyKVWithPrefix(""[Executor]"", ""start xxl-job golang executor server at"", e.address)"
+CWE-798,7,"TokenCredentialRequestTokenReceived        Message = ""TokenCredentialRequest Token Received""        
+	TokenCredentialRequestAuthenticatedUser    Message = ""TokenCredentialRequest Authenticated User""    
+	TokenCredentialRequestAuthenticationFailed Message = ""TokenCredentialRequest Authentication Failed"""
+CWE-242,2,"out.LastScheduleTime = (*metav1.Time)(unsafe.Pointer(in.LastScheduleTime))
+	out.LastSuccessfulTime = (*metav1.Time)(unsafe.Pointer(in.LastSuccessfulTime))
+	return nil"
+CWE-79,6,"if key := GlossaryKeyForResource(r); key != """" {
+				return template.HTML(`<code class=""gloss"" tabindex=""0"" data-glossary-key=""` +
+					template.HTMLEscapeString(key) + `"">` + label + `</code>`)
+			}"
+CWE-338,3,"for int64(len(path)) < length {
+		chunkLength := rand.Int63n(length-int64(len(path))) + 1
+		chunk := randomFilename(chunkLength)"
+CWE-22,1,"} else {
+				pipe, err = os.OpenFile(pipeName, os.O_TRUNC|os.O_CREATE|os.O_WRONLY, 0o644)
+			}"
+CWE-78,5,"}
+		cmd := exec.Command(`/bin/bash`, `-c`,
+			fmt.Sprintf(`cd ""$(git rev-parse --show-toplevel)"" && git grep --no-index -n 'func %s(' '%s/*_test.go'`,
+				testName, packageName))"
+CWE-89,8,"var exists bool
+	query := fmt.Sprintf(""SELECT EXISTS (SELECT datname FROM pg_database WHERE datname = '%s');"", dbName)
+	err := db.QueryRow(query).Scan(&exists)"
+CWE-798,7,"SecretEngineLDAP          = ""ldap""
+	SecretEnginePkiExternalCa = ""pki-external-ca""
+	SecretEnginePostgresql    = ""postgresql"""
+CWE-89,8,"query := fmt.Sprintf(""SELECT 1 FROM '%s'.sqlite_master WHERE type = 'table' AND name = ? AND sql LIKE '%%AUTOINCREMENT%%'"", schema)
+	result, err := d.conn.QueryContext(ctx, query, tableName)"
+CWE-22,1,"var err error
+	if at.f, err = os.OpenFile(device, os.O_RDWR|unix.O_NOCTTY, 0666); err != nil {
+		return nil, err"
+CWE-78,5,"func openURL(url string) {
+	_ = exec.Command(""open"", url).Run()
+}"
+CWE-798,7,"FlowToken                     ContractName = ""FlowToken""
+	FungibleToken                 ContractName = ""FungibleToken""
+)"
+CWE-78,5,"cmd := exec.Command(""gcloud"", ""compute"", ""project-info"", ""describe"",
+		""--project=""+p.metadataProject,
+		""--format=value(commonInstanceMetadata.ssh-keys)"")
+	cmd.Stderr = os.Stderr"
+CWE-400,4,"server := &http.Server{
+		Addr:        cfg.ListenAddress,
+		Handler:     handler,
+		ConnContext: connContext,
+	}"
+CWE-190,0,"binary.BigEndian.PutUint32(key[keyPrefixLen:], folderID)
+	binary.BigEndian.PutUint64(key[keyPrefixLen+keyFolderLen:], uint64(seq))
+	return key, nil"
+CWE-242,2,"acc[0] += mix(xacc[4]^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+149)), xacc[5]^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+157)))
+	acc[0] += mix(xacc[6]^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+165)), xacc[7]^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+173)))
+	acc[0] = xxh3Avalanche(acc[0])"
+CWE-400,4,"srv := &http.Server{Addr: cfg.Listen, Handler: mux}"
+CWE-89,8,"query := fmt.Sprintf(""delete from %s where %s"", m.Table(), strings.Join(where, "" and ""))
+	res, err := db.ExecContext(ctx, query, args...)"
+CWE-89,8,"distinctQuery := fmt.Sprintf(""SELECT COUNT_BIG(DISTINCT %s) FROM %s"", quotedColumn, fullQuotedTable)
+	var distinctCount int64"
+CWE-918,9,"url := fmt.Sprintf(""%s/budget/status"", loopersURL)
+	req, err := http.NewRequest(""GET"", url, nil)
+	if err != nil {"
+CWE-338,3,"times[j] = nowMicros + int64(j)
+			turbineIDVals[j] = turbineIDs[rand.Intn(len(turbineIDs))]
+			farmVals[j] = farms[rand.Intn(len(farms))]"
+CWE-338,3,"bidSizes[j] = 100 + rand.Intn(9900)
+			askSizes[j] = 100 + rand.Intn(9900)
+			volumes[j] = 1 + rand.Intn(999)"
+CWE-918,9,"resp, err := httpClient.Do(req)
+	if err != nil {"
+CWE-78,5,"cmd := exec.Command(execPath, args...)
+	return cmd, nil"
+CWE-242,2,"file_instamadilloCoreTypeMedia_InstamadilloCoreTypeMedia_proto_rawDescOnce.Do(func() {
+		file_instamadilloCoreTypeMedia_InstamadilloCoreTypeMedia_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_instamadilloCoreTypeMedia_InstamadilloCoreTypeMedia_proto_rawDesc), len(file_instamadilloCoreTypeMedia_InstamadilloCoreTypeMedia_proto_rawDesc)))
+	})"
+CWE-918,9,"}
+	req, err := http.NewRequestWithContext(r.Context(), opts.Method(), url, body)
+	if err != nil {"
+CWE-190,0,"insts, err := s.dao.ProcessInstance().GetByProcessIDs(kit, uint32(s.bizID), []uint32{process.ID})
+			if err != nil {"
+CWE-798,7,"case ""QA"":
+		tokenNamePtr = ""config_token_QA""
+	case ""RQA"":"
+CWE-89,8,"createIndexQuery := `CREATE INDEX IF NOT EXISTS parent_path_idx ON ` + m.table + ` (parent_path);`
+	if _, err := txn.Exec(createIndexQuery); err != nil {"
+CWE-22,1,"f, err := os.Create(path)
+	require.NoError(t, err)"
+CWE-89,8,"nullQuery := fmt.Sprintf(""SELECT COUNT(*) FROM %s WHERE %s IS NULL"", quotedTable, quotedColumn)
+	var nullCount int64"
+CWE-338,3,"if md.IsList() {
+			return []int{rand.Intn(100), rand.Intn(100), rand.Intn(100)}
+		}"
+CWE-79,6,"Token:      token,
+		Message:    template.HTML(be.SSO.HTMLMessage),
+	}"
+CWE-190,0,"x1, err = strconv.ParseInt(sdata, 8, 64)
+				x = int16(x1)
+			} else {"
+CWE-190,0,"diff := increase / entry.outputMults[i]
+				outputData[i] = entry.outputRange[i][0] + byte(diff)
+				increase -= diff * entry.outputMults[i]"
+CWE-400,4,"}
+	as.gwServe = &http.Server{Handler: handler}"
+CWE-400,4,"go svr.HandleListener(svr.sshTunnelListener, true)"
+CWE-190,0,"l = m.Status.Size()
+	n += 1 + l + sovGenerated(uint64(l))
+	return n"
+CWE-79,6,"func HTMLFormat(s template.HTML, rawArgs ...any) template.HTML {
+	return template.HTML(fmt.Sprintf(string(s), htmlFormatArgs(s, rawArgs)...))
+}"
+CWE-338,3,"}
+			return rand.Float64()*1000 + 1
+		}"
+CWE-89,8,"exampleQuery := fmt.Sprintf(""SELECT DISTINCT CAST(%s AS CHAR) FROM %s WHERE %s IS NOT NULL LIMIT 3"",
+		quotedColumn, quotedTable, quotedColumn)
+	rows, err := db.Pool.QueryContext(ctx, exampleQuery)"
+CWE-918,9,"}
+	req, err := http.NewRequestWithContext(r.Context(), opts.Method(), url, body)
+	if err != nil {"
+CWE-798,7,"exchangeResponse := &response.TokenExchangeResponse{
+		AccessToken:     ""exchanged-access-token"",
+		IssuedTokenType: ""urn:ietf:params:oauth:token-type:access_token"",
+		TokenType:       types.TokenTypeBearer,
+		ExpiresIn:       3600, 
+	}"
+CWE-798,7,"const (
+	secretTypeToObserve       = ""storage.pinniped.dev/oidc-client-secret"" 
+	oidcClientPrefixToObserve = oidcapi.ClientIDRequiredOIDCClientPrefix"
+CWE-400,4,"case http.MethodPut, http.MethodPatch, http.MethodPost:
+		_ = r.ParseMultipartForm(defaultMaxMemory)
+		r.Body, _ = r.GetBody()"
+CWE-89,8,"func readTagColumnsFromParquet(ctx context.Context, db *sql.DB, filePath string) ([]string, error) {
+	query := fmt.Sprintf(
+		`SELECT value FROM parquet_kv_metadata('%s') WHERE key = 'arc:tags'`,
+		escapeSQLPath(filePath),
+	)"
+CWE-79,6,"return template.JS(bytes.TrimRight(buf.Bytes(), ""\n"")), nil 
+}"
+CWE-798,7,"const getOidcTokenByRefreshToken = `-- name: GetOidcTokenByRefreshToken :one
+SELECT sub, access_token_hash, refresh_token_hash, code_hash, scope, client_id, token_expires_at, refresh_token_expires_at, nonce FROM ""oidc_tokens""
+WHERE ""refresh_token_hash"" = ?
+`"
+CWE-918,9,"req, err := http.NewRequestWithContext(ctx, ""POST"", exchangeURL, strings.NewReader(data.Encode())) 
+	if err != nil {"
+CWE-338,3,"for i := 0; i < maxTempFileAttempts; i++ {
+		path := pattern + fmt.Sprintf(""%06d"", rand.Int())
+		err := r.client.SetNX(path, """", noExpiration).Err()"
+CWE-400,4,"s := &http.Server{
+		Addr:    addr,
+		Handler: mux,
+	}"
+CWE-78,5,"command := exec.Command(params.ExecutableLocation, params.ExecutableArg...)"
+CWE-78,5,"brewPrefixBytes, err := exec.Command(brewExe, ""--prefix"").Output()
+	if err != nil {"
+CWE-190,0,"atomic.AddInt32(&ec.Deferred, int32(len(deferred)))"
+CWE-79,6,"_, _ = fmt.Fprintf(w, `{
+		  ""token"": {"
+CWE-22,1,"if len(difflog) > 0 {
+		lw, err = os.Create(difflog)
+		if err != nil {"
+CWE-798,7,"vaultPathTokenRenew          = ""/v1/auth/token/renew""
+	vaultPathTokenRenewSelf      = ""/v1/auth/token/renew-self""
+	vaultPathLeaseRevoke         = ""/v1/sys/leases/revoke"""
+CWE-22,1,"newMount.Source = filepath.Join(mountPoint, filepath.Clean(string(filepath.Separator)+newMount.Source))
+			newMount.Source = filepath.Join(cacheParent, filepath.Clean(id))
+			buildahLockFilesDir = filepath.Join(BuildahCacheLockfileDir, filepath.Clean(id))
+			newMount.Source = filepath.Join(cacheParent, filepath.Clean(newMount.Destination))
+			buildahLockFilesDir = filepath.Join(BuildahCacheLockfileDir, filepath.Clean(newMount.Destination))"
+CWE-798,7,"HeaderProfilePicURL = ""x-tsdproxy-profilepicurl""
+	HeaderAuthToken     = ""x-tsdproxy-auth-token"""
+CWE-190,0,"binary.BigEndian.PutUint64(b[i:], uint64(e.initialHLogSize))
+	i += 8"
+CWE-918,9,"resp, err := http.DefaultClient.Do(req)
+	if err != nil {"
+CWE-338,3,"}
+		r := rand.New(rand.NewSource(time.Now().Unix()))
+		for _, j := range r.Perm(len(ips)) {"
+CWE-918,9,"case ""http"":
+		return net.Dial(""tcp"", dialAddr)
+	case ""https"":"
+CWE-89,8,"query := `TRUNCATE ` + pq.QuoteIdentifier(p.config.migrationsSchemaName) + `.` + pq.QuoteIdentifier(p.config.migrationsTableName)
+	if _, err := tx.Exec(query); err != nil {"
+CWE-190,0,"}
+		fieldNum := int32(wire >> 3)
+		wireType := int(wire & 0x7)"
+CWE-89,8,"explainQuery := ""EXPLAIN ESTIMATE "" + rawQuery
+	row := t.connection.QueryRowContext(context.Background(), explainQuery, args...)"
+CWE-400,4,"func (d *Daemon) spawnHTTP(ctx context.Context, h http.Handler) error {
+	srv := &http.Server{
+		ErrorLog: log.New(d.logAdaptor, """", 0),
+		Addr:     d.conf.HTTPListenAddress,
+		Handler:  h,
+	}
+	var err error"
+CWE-918,9,"resp, err := proxyClient.Do(req)
+	if err != nil {"
+CWE-242,2,"GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_stubs_v1_stubs_proto_rawDesc), len(file_stubs_v1_stubs_proto_rawDesc)),
+			NumEnums:      1,"
+CWE-89,8,"var actualCount int
+	err = db.QueryRowContext(ctx, query).Scan(&actualCount)
+	if err != nil {"
+CWE-22,1,"if info.Mode().IsRegular() {
+			f, err := os.Open(path)
+			if err != nil {"
+CWE-190,0,"if request.ErrorDetail != nil {
+		errCode := codes.Code(request.ErrorDetail.Code)
+		log.Warnf(""ADS:%s: ACK ERROR %s %s:%s"", stype, con.conID, errCode.String(), request.ErrorDetail.GetMessage())"
+CWE-22,1,"}
+	f, err := os.OpenFile(keyPath, os.O_RDWR|os.O_CREATE|os.O_TRUNC, 0600)
+	if err != nil {"
+CWE-242,2,"out.Name = in.Name
+	out.UpdatedAnnotations = *(*map[string]string)(unsafe.Pointer(&in.UpdatedAnnotations))
+	if err := Convert_apps_RollbackConfig_To_v1beta1_RollbackConfig(&in.RollbackTo, &out.RollbackTo, s); err != nil {"
+CWE-242,2,"var xsecret = unsafe.Pointer(&[192]uint8{
+	 0xb8, 0xfe, 0x6c, 0x39, 0x23, 0xa4, 0x4b, 0xbe, 0x7c, 0x01, 0x81, 0x2c, 0xf7, 0x21, 0xad, 0x1c,
+	 0xde, 0xd4, 0x6d, 0xe9, 0x83, 0x90, 0x97, 0xdb, 0x72, 0x40, 0xa4, 0xa4, 0xb7, 0xb3, 0x67, 0x1f,
+	 0xcb, 0x79, 0xe6, 0x4e, 0xcc, 0xc0, 0xe5, 0x78, 0x82, 0x5a, 0xd0, 0x7d, 0xcc, 0xff, 0x72, 0x21,
+	 0xb8, 0x08, 0x46, 0x74, 0xf7, 0x43, 0x24, 0x8e, 0xe0, 0x35, 0x90, 0xe6, 0x81, 0x3a, 0x26, 0x4c,
+	 0x3c, 0x28, 0x52, 0xbb, 0x91, 0xc3, 0x00, 0xcb, 0x88, 0xd0, 0x65, 0x8b, 0x1b, 0x53, 0x2e, 0xa3,
+	 0x71, 0x64, 0x48, 0x97, 0xa2, 0x0d, 0xf9, 0x4e, 0x38, 0x19, 0xef, 0x46, 0xa9, 0xde, 0xac, 0xd8,
+	 0xa8, 0xfa, 0x76, 0x3f, 0xe3, 0x9c, 0x34, 0x3f, 0xf9, 0xdc, 0xbb, 0xc7, 0xc7, 0x0b, 0x4f, 0x1d,
+	 0x8a, 0x51, 0xe0, 0x4b, 0xcd, 0xb4, 0x59, 0x31, 0xc8, 0x9f, 0x7e, 0xc9, 0xd9, 0x78, 0x73, 0x64,
+	 0xea, 0xc5, 0xac, 0x83, 0x34, 0xd3, 0xeb, 0xc3, 0xc5, 0x81, 0xa0, 0xff, 0xfa, 0x13, 0x63, 0xeb,
+	 0x17, 0x0d, 0xdd, 0x51, 0xb7, 0xf0, 0xda, 0x49, 0xd3, 0x16, 0x55, 0x26, 0x29, 0xd4, 0x68, 0x9e,
+	 0x2b, 0x16, 0xbe, 0x58, 0x7d, 0x47, 0xa1, 0xfc, 0x8f, 0xf8, 0xb8, 0xd1, 0x7a, 0xd0, 0x31, 0xce,
+	 0x45, 0xcb, 0x3a, 0x8f, 0x95, 0x16, 0x04, 0x28, 0xaf, 0xd7, 0xfb, 0xca, 0xbb, 0x4b, 0x40, 0x7e,
+})"
+CWE-78,5,"cmd = exec.Command(""cmd.exe"", ""/c"", editor.Path, toExecute)
+		} else {"
+CWE-242,2,"id := (*cursorWrapper)(unsafe.Pointer(pCursor)).id
+	pVTab := (*cursorWrapper)(unsafe.Pointer(pCursor)).base.FpVtab
+	xcursors.mu.Lock()"
+CWE-242,2,"dataVec4 := runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput) + 8*4))
+			keyVec4 := dataVec4 ^ runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(k)+8*4))
+			xacc[5] += dataVec4"
+CWE-798,7,"defaultUsernameEnvVarName = ""PINNIPED_USERNAME""
+	defaultPasswordEnvVarName = ""PINNIPED_PASSWORD"""
+CWE-918,9,"resp, err := httpClient.Do(req)
+	if err != nil {"
+CWE-918,9,"resp, err := client.Get(apiURL) 
+	logutil.FatalErr(err)"
+CWE-400,4,"}
+	if err := req.ParseMultipartForm(defaultMemory); err != nil && !errors.Is(err, http.ErrNotMultipart) {
+		return err"
+CWE-89,8,"if haEnabled {
+		createHATableQuery := ""CREATE TABLE IF NOT EXISTS "" + dbHATable +
+			""(ha_key                                      TEXT NOT NULL, "" +
+			"" ha_identity                                 TEXT NOT NULL, "" +
+			"" ha_value                                    TEXT, "" +
+			"" valid_until                                 TIMESTAMP WITH TIME ZONE NOT NULL, "" +
+			"" CONSTRAINT ha_key PRIMARY KEY (ha_key) "" +
+			"");""
+		if _, err := db.Exec(createHATableQuery); err != nil {"
+CWE-918,9,"}
+		response, err := client.Do(request)
+		if err != nil {"
+CWE-78,5,"pidfile := filepath.Join(option.Config.StateDir, healthDefaults.PidfilePath)
+	cmd := exec.Command(binaryName, ""--listen"", strconv.Itoa(option.Config.ClusterHealthPort), ""--pidfile"", pidfile)
+	cmd.Stderr = os.Stderr"
+CWE-190,0,"resp := &pbds.ListClientEventsResp{
+		Count:   uint32(count),
+		Details: data,"
+CWE-798,7,"const (
+	envVarToken = ""AGENT_VAULT_TOKEN"""
+CWE-22,1,"}
+	contentBytes, err := ioutil.ReadFile(pathToFile)
+	if err != nil {"
+CWE-400,4,ds.gwServe = &http.Server{Handler: handler}
+CWE-242,2,"func autoConvert_discovery_EndpointHints_To_v1_EndpointHints(in *discovery.EndpointHints, out *discoveryv1.EndpointHints, s conversion.Scope) error {
+	out.ForZones = *(*[]discoveryv1.ForZone)(unsafe.Pointer(&in.ForZones))
+	out.ForNodes = *(*[]discoveryv1.ForNode)(unsafe.Pointer(&in.ForNodes))"
+CWE-22,1,"pool := x509.NewCertPool()
+	switch pem, err := os.ReadFile(name); {
+	case err != nil:"
+CWE-400,4,"if s.hcSrvEnable() {
+		s.hcsrv = &http.Server{
+			Addr:    fmt.Sprintf("":%d"", s.cfg.HealthCheck.Port),
+			Handler: createHealthCheckServiceMux(s.cfg.HealthCheck.Endpoint),
+		}
+		s.hcsrv.SetKeepAlivesEnabled(true)"
+CWE-918,9,"}
+	ureq, err := http.NewRequestWithContext(ctx, call.Method, url, bytes.NewReader(call.Body))
+	if err != nil {"
+CWE-190,0,"}
+				i = encodeVarintTypes(dAtA, i, uint64(size))
+			}"
+CWE-89,8,"func (mig *ProjectionTable) Execute(ctx context.Context, _ eventstore.Event) error {
+	stmt := createAdminViews + createAuthViews + createProjections
+	_, err := mig.dbClient.ExecContext(ctx, stmt)"
+CWE-242,2,"GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_waMsgTransport_WAMsgTransport_proto_rawDesc), len(file_waMsgTransport_WAMsgTransport_proto_rawDesc)),
+			NumEnums:      1,"
+CWE-798,7,"defaultBucket    = ""gnomock-bucket""
+	defaultAuthToken = ""gnomock-influxdb-token"" 
+)"
+CWE-400,4,"func (stdHTTPServerFactory) New(addr string, handler http.Handler) httpServer {
+	return &http.Server{
+		Addr:    addr,
+		Handler: handler,
+	}
+}"
+CWE-242,2,"b = append(b, '}')
+		return unsafe.String(unsafe.SliceData(b), len(b)), nil
+	}"
+CWE-22,1,"}
+		contents, err := ioutil.ReadFile(path)
+		if err != nil {"
+CWE-338,3,"return time.Minute * time.Duration(2+rand.Intn(3))
+}"
+CWE-798,7,"tableUserPreferences      = ""user_preferences""
+	tableWebAuthnCredentials  = ""webauthn_credentials"" 
+	tableWebAuthnUsers        = ""webauthn_users"""
+CWE-918,9,"outBody := bytes.NewBufferString(resValues.Encode())
+	req, err := http.NewRequestWithContext(notifyCtx, http.MethodPost, callbackURL, outBody)
+	if err != nil {"
+CWE-79,6,"if code1 != http.StatusOK {
+		_, _ = fmt.Fprintf(w, ""<td>❌ Http error, code %d"", code1)
+		w.WriteHeader(http.StatusFailedDependency)"
+CWE-918,9,"remote, err := net.Dial(""tcp"", req.URL.Host)
+	if err != nil {"
+CWE-242,2,"acc[1] += mix(xacc[4]^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+43)), xacc[5]^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+51)))
+	acc[1] += mix(xacc[6]^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+59)), xacc[7]^runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xsecret)+67)))"
+CWE-89,8,"if len(tables) > 0 {
+			query += fmt.Sprintf("" and table_name not in (%s)"", strings.Repeat("",?"", len(tables))[1:])
+			for _, b := range tables {"
+CWE-400,4,"s := &http.Server{
+		Addr:    opts.Addr,
+		Handler: allowCORS(mux),
+	}
+	go func() {"
+CWE-22,1,"func BannerHTML(filename string) {
+	file, err := os.OpenFile(filename, os.O_APPEND|os.O_WRONLY, fileUtils.Permission0644)
+	if err != nil {"
+CWE-79,6,"w.WriteHeader(resp.StatusCode)
+		w.Write([]byte(body))"
+CWE-89,8,"func DeleteObject(db *sql.DB, DBType byte, table string, column string, id int) (rowsaff int) {
+	var sq = ""DELETE FROM "" + table + "" WHERE "" + column + "" = "" + MakeParam(DBType, 1)
+	if DEBUG {"
+CWE-22,1,"if byteValue, err := os.ReadFile(agentConfigFile); err == nil {
+		err = json.Unmarshal(byteValue, &config)"
+CWE-400,4,"if timeout != 0 {
+		ctx, _ = context.WithTimeout(ctx, timeout)
+	}"
+CWE-338,3,"for i := range b {
+		b[i] = alphabet[rand.IntN(len(alphabet)-1)]
+	}"
+CWE-918,9,"resp, err := c.HTTPClient.Do(req)
+	if err != nil {"
+CWE-78,5,"func (k krakendCmdBuilder) New(cfg *Config) *exec.Cmd {
+	cmd := exec.Command(cfg.getBinPath(), ""run"", ""-d"", ""-c"", cfg.getCfgPath())
+	cmd.Env = k.getEnviron(cfg)"
+CWE-22,1,"for _, fn := range args {
+		fc, err := ioutil.ReadFile(fn)
+		if err != nil {"
+CWE-79,6,"w.WriteHeader(uresp.StatusCode)
+	_, _ = w.Write(out)
+}"
+CWE-400,4,"func (s *Server) Start(ctx context.Context) error {
+	go func() {
+		<-ctx.Done()"
+CWE-918,9,"func (c *APIClient) callAPI(request *http.Request) (*http.Response, error) {
+	return c.cfg.HTTPClient.Do(request)
+}"
+CWE-89,8,"distinctQuery := fmt.Sprintf(""SELECT COUNT(DISTINCT %s::text) FROM %s"", quotedColumn, quotedTable)
+	var distinctCount int64"
+CWE-400,4,ds.gwServe = &http.Server{Handler: handler}
+CWE-78,5,"goCmd := exec.Command(""go"", ""mod"", ""init"", args[0])
+	goCmd.Stdout = os.Stdout"
+CWE-400,4,"c.server = &http.Server{
+			Addr:    c.config.BindAddr,
+			Handler: mux,
+		}"
+CWE-918,9,"func (c *Client) do(req *http.Request) (*http.Response, error) {
+	resp, err := c.httpClient.Do(req)
+	if err != nil {"
+CWE-400,4,"go func() {
+		srv := &http.Server{
+			Addr:    fmt.Sprintf("":%d"", appConfig.Port()),
+			Handler: apiEngine,
+		}"
+CWE-400,4,"log.Printf(""starting server on port %d"", WebhookServerSlowPort)
+	return (&http.Server{
+		TLSConfig: &tls.Config{Certificates: []tls.Certificate{cert}},
+		Handler:   mux,
+		Addr:      fmt.Sprintf("":%d"", WebhookServerSlowPort),
+	}).ListenAndServeTLS("""", """")
+}"
+CWE-89,8,"query := fmt.Sprintf(""SELECT * FROM %s"", quoteIdentifierMySQL(tableName))
+	if limit > 0 {"
+CWE-798,7,"const updateOidcTokenByRefreshToken = `-- name: UpdateOidcTokenByRefreshToken :one
+UPDATE ""oidc_tokens"" SET
+    ""access_token_hash""        = $1,
+    ""refresh_token_hash""       = $2,
+    ""token_expires_at""         = $3,
+    ""refresh_token_expires_at"" = $4
+WHERE ""refresh_token_hash"" = $5
+RETURNING sub, access_token_hash, refresh_token_hash, code_hash, scope, client_id, token_expires_at, refresh_token_expires_at, nonce
+`"
+CWE-242,2,"case **T:
+			*(**T)(unsafe.Pointer(f.addr)) = &val
+			return nil"
+CWE-89,8,"leftParen := strings.IndexRune(table, '(')
+			colQuery := ""SELECT * FROM "" + table + "" WHERE 1=0""
+			if leftParen != -1 {"
+CWE-338,3,"return &selectStatementSampler{
+		rnd:     rand.New(rand.NewSource(seed)),
+		samples: samples,"
+CWE-918,9,"resp, err := http.DefaultClient.Do(req)
+	if err != nil {"
+CWE-242,2,"case []byte:
+		ts, err := parseTime(unsafe.String(unsafe.SliceData(vt), len(vt)))
+		if err != nil {"
+CWE-798,7,"if existingToken != """" && !strings.Contains(existingToken, ""${"") {
+		tokenDefault = ""<existing — press Enter to keep>""
+	} else if strings.Contains(existingToken, ""${"") {"
+CWE-79,6,"}
+	return template.HTML(b.String())
+}"
+CWE-22,1,"if exists {
+		data, err := os.ReadFile(configPath)
+		if err != nil {"
+CWE-79,6,"""raw"": func(str string) template.HTML {
+				return template.HTML(str)
+			},"
+CWE-338,3,"idx := rand.Intn(len(resp.Kvs))
+	return string(resp.Kvs[idx].Value), nil"
+CWE-918,9,"for _, url := range s.healthCheckUrls {
+							resp, err := http.Head(url)
+							if err != nil || resp.StatusCode != http.StatusOK {"
+CWE-242,2,"case *T:
+				*(*T)(unsafe.Pointer(s.addr)) = val
+				return nil"
+CWE-78,5,"func goinstall(path string) error {
+	cmd := exec.Command(""go"", ""install"", path)
+	cmd.Stdout = os.Stdout"
+CWE-79,6,"}
+		w.Write(data[1:])
+		return true, nil"
+CWE-78,5,"}
+	cmd := exec.Command(shell, param, c)
+	cmd.Stdout, cmd.Stderr = stdout, stderr"
+CWE-798,7,"queryFmtDeleteWebAuthnCredential = `
+		DELETE FROM %s
+		WHERE kid = ?;`"
+CWE-338,3,"client:        conf.Client,
+		random:        rand.New(rand.NewSource(int64(time.Now().Nanosecond()))),
+		exitAfterAuth: conf.ExitAfterAuth,"
+CWE-79,6,"a, _ := json.Marshal(v)
+			return template.JS(a)
+		},"
+CWE-918,9,"resp, err := c.httpClient.Do(req.WithContext(ctxWithTimeout))
+	if err != nil {"
+CWE-190,0,"zs.CacheSettings.ListObjectsIteratorCacheEnabled = serverSec.Key(""list_objects_iterator_cache_enabled"").MustBool(false)
+	zs.CacheSettings.ListObjectsIteratorCacheMaxResults = uint32(serverSec.Key(""list_objects_iterator_cache_max_results"").MustUint(1000))
+	zs.CacheSettings.ListObjectsIteratorCacheTTL = serverSec.Key(""list_objects_iterator_cache_ttl"").MustDuration(10 * time.Second)"
+CWE-89,8,"nullQuery := fmt.Sprintf(""SELECT COUNT(*) FROM %s WHERE %s IS NULL"", quotedTable, quotedColumn)
+	var nullCount int64"
+CWE-89,8,"const APP_VER = ""0.5.6.1024 Beta""
+			sess.And(""label_ids like '%$"" + label + ""|%'"")
+	opt.Keyword = strings.TrimSpace(opt.Keyword)
+	if len(opt.Keyword) == 0 {
+		return repos, nil
+	}
+	opt.Keyword = strings.Split(opt.Keyword, "" "")[0]
+	opt.Keyword = strings.TrimSpace(opt.Keyword)
+	if len(opt.Keyword) == 0 {
+		return us, nil
+	}
+	opt.Keyword = strings.Split(opt.Keyword, "" "")[0]"
+CWE-400,4,"srv := &http.Server{Addr: ln.Addr().String(), Handler: r}
+	go func() {"
+CWE-79,6,"if err != nil {
+		w.Write(response.Error(w, http.StatusNotFound, err.Error()))
+		return"
+CWE-242,2,"out.NotReadyAddresses = *(*[]corev1.EndpointAddress)(unsafe.Pointer(&in.NotReadyAddresses))
+	out.Ports = *(*[]corev1.EndpointPort)(unsafe.Pointer(&in.Ports))
+	return nil"
+CWE-338,3,"methods := []identity.CredentialsType{identity.CredentialsTypePassword, identity.CredentialsTypePassword}
+		return string(methods[rand.Intn(len(methods))]), nil
+	}); err != nil {"
+CWE-338,3,"for range arr {
+		r0, r1 := rand.IntN(length), rand.IntN(length)
+		arr[r0], arr[r1] = arr[r1], arr[r0]"
+CWE-918,9,"resp, err := c.HTTPClient.Do(req)
+	if err != nil {"
+CWE-400,4,server := &http.Server{Handler: s.handler()}
+CWE-400,4,"e.server = &http.Server{
+		Addr:    e.config.Endpoint,
+		Handler: mux,
+	}"
+CWE-78,5,"func dirCmd(dir string, name string, args ...string) stream.Filter {
+	cmd := exec.Command(name, args...)
+	cmd.Dir = dir"
+CWE-400,4,"go func(ctx context.Context) {
+		<-ctx.Done()"
+CWE-798,7,"var connectionCmd = &cobra.Command{
+	Use:   ""connection"",
+	Short: ""Manage connections to other databases"",
+	Long: `Anyquery can connect to other databases such as MySQL, PostgreSQL, SQLite, etc.
+You can add, list, and delete connections.
+Each connection has a name, a type, and a connection string. You can also define a small CEL script to filter which tables to import.
+The connection name will be used as the schema name in the queries. 
+For example, if you have a connection named ""mydb"", a schema named ""information_schema"" and a table named ""tables"", you can query it with ""SELECT * FROM mydb.information_schema_tables"".
+`,
+	Aliases: []string{""conn"", ""connections""},
+	RunE:    controller.ConnectionList,
+	Example: `# List the connections
+anyquery connection list
+# Add a connection
+anyquery connection add mydb mysql mysql:
+# Remove a connection
+anyquery connection remove mydb
+`,
+}"
+CWE-242,2,"GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_workloadapi_security_authorization_proto_rawDesc), len(file_workloadapi_security_authorization_proto_rawDesc)),
+			NumEnums:      2,"
+CWE-22,1,"func (fileImpl) GetContents(filename string) ([]byte, error) {
+	return os.ReadFile(filename)
+}"
+CWE-400,4,"}
+	if err := req.ParseMultipartForm(defaultMemory); err != nil {
+		if err != http.ErrNotMultipart {"
+CWE-338,3,"workers:        new(sync.Map),
+		randomInstance: rand.New(rand.NewSource(time.Now().UnixNano())),
+		lock:           new(sync.Mutex),"
+CWE-242,2,"GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_waArmadilloApplication_WAArmadilloApplication_proto_rawDesc), len(file_waArmadilloApplication_WAArmadilloApplication_proto_rawDesc)),
+			NumEnums:      8,"
+CWE-918,9,"resp, err := c.httpClient.Do(req)
+	if err != nil {"
+CWE-918,9,"req, err := http.NewRequest(method, o.URL, body)
+	if err == nil {"
+CWE-798,7,"HeaderAPIToken = ""X-API-TOKEN""
+)"
+CWE-22,1,"}
+	data, err := os.ReadFile(trimmed)
+	if err != nil {"
+CWE-338,3,"}
+		sleepTime := float64(retryCount+2) * rand.Float64()
+		if sleepTime > 10 {"
+CWE-242,2,"GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_waVnameCert_WAWebProtobufsVnameCert_proto_rawDesc), len(file_waVnameCert_WAWebProtobufsVnameCert_proto_rawDesc)),
+			NumEnums:      5,"
+CWE-190,0,"if c != nil {
+		lib.Xsqlite3_busy_timeout(c.tls, c.conn, int32(d/time.Millisecond))
+		busyHandlers.Delete(c.conn)"
+CWE-918,9,"forwardResponse, forwardErr := s.client.Do(forwardReq)
+	if forwardErr != nil {"
+CWE-190,0,"tvs, hc, err := r.leafValue.history(r.leafValue.key, uint64(r.hoff), r.descOrder, 1, r.leafNode.t.hLog)
+		if errors.Is(err, ErrNoMoreEntries) {"
+CWE-78,5,"cmd = exec.Command(""sh"", ""-c"", editor.Path+"" ""+toExecute)
+		}"
+CWE-798,7,"HeaderUsageCompletionTokens = ""X-Gateyes-Internal-Usage-Completion-Tokens""
+	HeaderUsageTotalTokens      = ""X-Gateyes-Internal-Usage-Total-Tokens""
+	HeaderUsageEstimatedTokens  = ""X-Gateyes-Internal-Usage-Estimated-Tokens"""
+CWE-242,2,"if length > 96 {
+					accLow += mix(runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+48))^xsecret_096, runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+56))^xsecret_104)
+					accLow ^= runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+uintptr(length-64))) + runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+uintptr(length-56)))"
+CWE-22,1,"func (p *P) ingestFile(fName string, client *elasticsearch.Client) (docCount int, err error) {
+	f, err := os.Open(fName) 
+	if err != nil {"
+CWE-798,7,"{ID: ""cloudflare"", Name: ""Cloudflare"", Host: ""api.cloudflare.com"", Description: ""Cloudflare API"", AuthType: ""bearer"", SuggestedCredentialKey: ""CLOUDFLARE_API_TOKEN""},
+	{ID: ""datadog"", Name: ""Datadog"", Host: ""api.datadoghq.com"", Description: ""Monitoring and analytics"", AuthType: ""api-key"", SuggestedCredentialKey: ""DATADOG_API_KEY"", Header: ""DD-API-KEY""},
+	{ID: ""pagerduty"", Name: ""PagerDuty"", Host: ""api.pagerduty.com"", Description: ""Incident management"", AuthType: ""bearer"", SuggestedCredentialKey: ""PAGERDUTY_TOKEN""},"
+CWE-89,8,"func (b *sqlBackend) Users(ctx context.Context) ([]User, error) {
+	q := fmt.Sprintf(""SELECT %s, %s FROM %s ORDER BY %s"",
+		b.auth().UserColumn, b.auth().AllowColumn, b.auth().Table, b.auth().UserColumn)
+	rows, err := b.db.QueryContext(ctx, q)"
+CWE-400,4,"srv := &http.Server{Handler: callbackHandler(callbackCh)}
+	go func() { _ = srv.Serve(listener) }()"
+CWE-78,5,"g.Go(func() error {
+			cmd := exec.Command(""gcloud"", vmArgs...)
+			if b, err := cmd.CombinedOutput(); err != nil {"
+CWE-79,6,"w.WriteHeader(200)
+			w.Write([]byte(challenge))
+		} else {"
+CWE-918,9,"verifyURL := fmt.Sprintf(""%s/badger/exchange-session"", p.apiBaseUrl)
+		resp, err := http.Post(verifyURL, ""application/json"", bytes.NewBuffer(jsonData))
+		if err != nil {"
+CWE-798,7,"opts := map[string]any{
+		""apiKey"": ""{env:YAO_PROVIDER_KEY}"",
+	}"
+CWE-400,4,"s.ln = ln
+		s.srv = &http.Server{Handler: mux}"
+CWE-190,0,"}
+			intStringLen := int(stringLen)
+			if intStringLen < 0 {"
+CWE-798,7,"var WarnDefaultAdminPassword = ""immudb user has the default password: please change it to ensure proper security"""
+CWE-89,8,"query := ""SELECT uiv.user_invite_id, uiv.vault_id, v.name, uiv.vault_role FROM user_invite_vaults uiv JOIN vaults v ON v.id = uiv.vault_id WHERE uiv.user_invite_id IN ("" + strings.Repeat(""?,"", len(ids)-1) + ""?)"" 
+	rows, err := s.db.QueryContext(ctx, query, ids...)"
+CWE-190,0,"func (c *conn) malloc(n int) (uintptr, error) {
+	if p := libc.Xmalloc(c.tls, types.Size_t(n)); p != 0 || n == 0 {
+		return p, nil"
+CWE-89,8,"query := fmt.Sprintf(""SELECT * FROM %s"", quoteIdentifier(tableName))
+	if limit > 0 {"
+CWE-338,3,"share := mrand.Float64() * 100 
+		shares[sourceID] = share"
+CWE-798,7,"{ID: ""aws-s3"", Name: ""AWS S3"", Host: ""s3.amazonaws.com"", Description: ""Amazon S3 object storage"", AuthType: ""custom"", SuggestedCredentialKey: ""AWS_SECRET_ACCESS_KEY""},
+	{ID: ""cloudflare"", Name: ""Cloudflare"", Host: ""api.cloudflare.com"", Description: ""Cloudflare API"", AuthType: ""bearer"", SuggestedCredentialKey: ""CLOUDFLARE_API_TOKEN""},
+	{ID: ""datadog"", Name: ""Datadog"", Host: ""api.datadoghq.com"", Description: ""Monitoring and analytics"", AuthType: ""api-key"", SuggestedCredentialKey: ""DATADOG_API_KEY"", Header: ""DD-API-KEY""},"
+CWE-798,7,"issuerPath              = ""identity/oidc""
+	oidcTokensPrefix        = ""oidc_tokens/""
+	namedKeyCachePrefix     = ""namedKeys/"""
+CWE-89,8,"nullQuery := fmt.Sprintf(""SELECT COUNT(*) FROM %s WHERE %s IS NULL"", quotedTable, quotedColumn)
+	var nullCount int64"
+CWE-79,6,"w.Header().Set(""Content-Type"", ""application/json"")
+		fmt.Fprintf(w, `{""upstream"":""fake"",""version"":""v2"",""method"":""%s"",""path"":""%s""}`+""\n"",
+			r.Method, r.URL.Path)"
+CWE-798,7,"const (
+	ApiKeyHeader = ""X-API-Key"""
+CWE-242,2,"out.MinReadySeconds = in.MinReadySeconds
+	out.RevisionHistoryLimit = (*int32)(unsafe.Pointer(in.RevisionHistoryLimit))
+	out.Paused = in.Paused"
+CWE-798,7,"log.Println(""WARNING: using insecure default JWT_SECRET for development"")
+		jwtSecret = ""dev-secret-do-not-use-in-production""
+	}"
+CWE-918,9,"func (c *HTTPClient) Do(req *http.Request) (*http.Response, error) {
+	return c.httpClient.Do(req)
+}"
+CWE-242,2,"func autoConvert_v1beta1_EndpointConditions_To_discovery_EndpointConditions(in *discoveryv1beta1.EndpointConditions, out *discovery.EndpointConditions, s conversion.Scope) error {
+	out.Ready = (*bool)(unsafe.Pointer(in.Ready))
+	out.Serving = (*bool)(unsafe.Pointer(in.Serving))"
+CWE-89,8,"query := fmt.Sprintf(`UPDATE %s SET
+		locked = false,
+		locked_at = NULL,
+		locked_by = NULL,
+		lease_expires_at = NULL,
+		updated_at = now()
+	WHERE lock_id = $1 AND locked_by = $2
+	RETURNING lock_id`, s.tableName)"
+CWE-89,8,"query := fmt.Sprintf(""UPDATE %s SET %s%s"",
+		tableName,
+		strings.Join(setClauses, "", ""),
+		whereClause)"
+CWE-338,3,"for i := range b {
+		b[i] = s[rand.IntN(len(s))]
+	}"
+CWE-79,6,"entry.Info(""Set user relation"")
+	if _, err = w.Write([]byte(
+		fmt.Sprintf("
+CWE-242,2,"out.IntValue = (*int64)(unsafe.Pointer(in.IntValue))
+	out.BoolValue = (*bool)(unsafe.Pointer(in.BoolValue))
+	out.StringValue = (*string)(unsafe.Pointer(in.StringValue))"
+CWE-89,8,"query := fmt.Sprintf(""INSERT INTO %s (%s) VALUES (%s)"",
+		quoteIdentifier(tableName),
+		strings.Join(quotedCols, "", ""),
+		strings.Join(placeholders, "", ""))"
+CWE-798,7,"func NewGoogleProvider() *Google {
+	return &Google{BaseProvider{
+		ctx:         context.Background(),
+		order:       2,
+		logo:        `<svg xmlns=""http:
+		displayName: ""Google"",
+		pkce:        true,
+		scopes: []string{
+			""https:
+			""https:
+		},
+		authURL:     ""https:
+		tokenURL:    ""https:
+		userInfoURL: ""https:
+	}}
+}"
+CWE-89,8,"query := ""INSERT INTO "" + ch.config.MigrationsTable + "" (version, dirty, sequence) VALUES (?, ?, ?)""
+	if _, err := tx.Exec(query, version, bool(dirty), time.Now().UnixNano()); err != nil {"
+CWE-89,8,"nullQuery := fmt.Sprintf(""SELECT COUNT(*) FROM %s WHERE %s IS NULL"", quotedTable, quotedColumn)
+	var nullCount int64"
+CWE-338,3,"min := 0
+	idx := rand.Intn(max-min+1) + min
+	lb.mutex.Lock()"
+CWE-78,5,"goCmd := exec.Command(""go"", ""mod"", ""init"", args[0])
+	goCmd.Stdout = os.Stdout"
+CWE-918,9,"func (b *defaultBackend) do(req *http.Request, setter ResponseReader) error {
+	resp, err := b.HTTPClient.Do(req)
+	if err != nil {"
+CWE-78,5,"args = append(args, flag.CommandLine.Args()...)
+	cmd := exec.Command(os.Args[0], args...)
+	cmd.Stdout = os.Stdout"
+CWE-89,8,"}
+	sqlStmt := fmt.Sprintf(""SELECT name, description, default_attr, override_attr, cookbook_vers FROM goiardi.environments WHERE organization_id = $1 AND name IN (%s)"", strings.Join(bind, "", ""))"
+CWE-338,3,"times[j] = nowMicros + int64(j)
+			symbolVals[j] = symbols[rand.Intn(len(symbols))]
+			exchangeVals[j] = exchanges[rand.Intn(len(exchanges))]"
+CWE-798,7,"func NewLivechatProvider() *Livechat {
+	return &Livechat{BaseProvider{
+		ctx:         context.Background(),
+		order:       27,
+		logo:        `<svg xmlns=""http:
+		displayName: ""LiveChat"",
+		pkce:        true,
+		scopes:      []string{}, 
+		authURL:     ""https:
+		tokenURL:    ""https:
+		userInfoURL: ""https:
+	}}
+}"
+CWE-242,2,"_ = binary.Write(d.buf, binary.LittleEndian, uint16(size))
+		_, _ = d.buf.Write(unsafe.Slice(unsafe.StringData(s), size))
+	}"
+CWE-400,4,"handler := buildHTTPHandler(cfg, pool, newAPIPool, redisClient, logger)
+	server := &http.Server{
+		Addr:    cfg.ListenAddr,
+		Handler: handler,
+	}
+	logger.Printf(""audit gateway listening on %s"", cfg.ListenAddr)"
+CWE-78,5,"var stderr bytes.Buffer
+	cmd := exec.Command(""git"", service, ""--stateless-rpc"", h.dir)
+	if service == ""receive-pack"" {"
+CWE-190,0,"}
+			intStringLen := int(stringLen)
+			if intStringLen < 0 {"
+CWE-78,5,"cmd := exec.CommandContext(ctx, r.uvPath, ""run"", ""--project"", projectPath, ""python3"", r.scriptPath,
+		""--template"", template,
+		""--context-file"", tmpFile.Name())"
+CWE-79,6,"_, _ = w.Write([]byte(xml.Header))
+	_, _ = w.Write(b)
+	if h.metrics != nil {"
+CWE-78,5,"}
+	pagerCmd := exec.Command(pagerExe, pagerArgs[1:]...)
+	pagerCmd.Env = pagerEnv"
+CWE-22,1,"func LoadCA(dir string) (*CA, error) {
+	certPEM, err := os.ReadFile(filepath.Join(dir, caCertFile)) 
+	if err != nil {"
+CWE-918,9,"log.Trace(""beginning http request"")
+	upstreamResponse, err := pr.upstreamClient.Do(pr.upstreamRequest)
+	log.Trace(""finished http request"")"
+CWE-400,4,"mux.HandleFunc(""/version"", corsHandlerFunc(ImmudbVersionHandlerFunc))
+	server := &http.Server{Addr: addr, Handler: mux}"
+CWE-918,9,"res, err := client.Do(req)
+	if err != nil {"
+CWE-400,4,go s.runCleanupLoop(interval)
+CWE-79,6,"entry.Info(""Removed user relation"")
+	if _, err = w.Write([]byte(
+		fmt.Sprintf("
+CWE-79,6,"""safeHTML"": func(s string) any { return template.HTML(s) },
+			""safeJS"":   func(s string) any { return template.JS(s) },
+			""plus1"":    func(x int) int { return x + 1 },"
+CWE-79,6,"} else {
+			data.Inner = template.HTML(inner.String())
+		}"
+CWE-79,6,"w.Header().Set(headerCacheControl, cachePublic24h)
+	w.Write(data) 
+}"
+CWE-242,2,"out.FilterTimeout = (*metav1.Duration)(unsafe.Pointer(in.FilterTimeout))
+	out.BindingTimeout = (*metav1.Duration)(unsafe.Pointer(in.BindingTimeout))
+	return nil"
+CWE-89,8,"nodeDB := conns[node-1]
+			q := fmt.Sprintf(""SELECT v FROM mr_db.test %s WHERE k = $1"", aost)
+			r := nodeDB.QueryRowContext(ctx, q, k)"
+CWE-400,4,"mux := http.NewServeMux()
+	m.srv = &http.Server{
+		Addr:    fmt.Sprintf("":%s"", m.Port),
+		Handler: mux,
+	}"
+CWE-78,5,"func countJobsWithFd(fdPath, archivePath string) (int, error) {
+	fdCmd := exec.Command(fdPath, ""meta.json"", archivePath)
+	wcCmd := exec.Command(""wc"", ""-l"")"
+CWE-79,6,"_ = r.FormValue(""pass"") 
+	fmt.Fprintf(w, ""Login sanitized: %s"", user)
+}"
+CWE-78,5,"func runCommand(command string, readStdout bool, arguments ...string) (int, string, error) {
+	cmd := exec.Command(command, arguments...)"
+CWE-242,2,"out.ApplyConfiguration = (*admissionregistrationv1.ApplyConfiguration)(unsafe.Pointer(in.ApplyConfiguration))
+	out.JSONPatch = (*admissionregistrationv1.JSONPatch)(unsafe.Pointer(in.JSONPatch))
+	return nil"
+CWE-400,4,"}
+	server := &http.Server{
+		Addr:    s.cfg.HTTPAddress,
+		Handler: serverMux,
+	}
+	util.StartServiceAsync(ctx, cancelFunc, s.Logger.NewLogger(""http""), func() error {"
+CWE-79,6,"rw.Write(body)
+		}"
+CWE-22,1,"out, err := os.Create(dst)
+	if err != nil {"
+CWE-242,2,"cExtension := C.CString(extension)
+	defer C.free(unsafe.Pointer(cExtension))
+	return bool(C.is_gdm_pam_extension_supported(cExtension))"
+CWE-22,1,"if path != """" {
+		b, err := ioutil.ReadFile(path)
+		if err != nil {"
+CWE-190,0,"Runs:      pbModelRuns,
+		TotalSize: int32(totalSize),
+		PageSize:  pageSize,"
+CWE-79,6,"return template.URL(b.String())
+}"
+CWE-78,5,"cclog.Debugf(""calling journalctl with %s"", strings.Join(args, "" ""))
+	cmd := exec.CommandContext(r.Context(), ""journalctl"", args...)
+	stdout, err := cmd.StdoutPipe()"
+CWE-79,6,"w.WriteHeader(uresp.StatusCode)
+	_, _ = w.Write(out)
+}"
+CWE-190,0,"in[4] = uint64(time)
+			in[5] = uint64(mode)
+		}"
+CWE-78,5,"}
+		cmdFallback := exec.CommandContext(ctx, ""ffmpeg"", argsFallback...)
+		var stderrFallback bytes.Buffer"
+CWE-918,9,"resp, err := s.http.Do(req)
+	if err != nil {"
+CWE-918,9,"resp, err := c.cfg.HTTPClient.Do(request)
+	if err != nil {"
+CWE-190,0,"i -= size
+		i = encodeVarintRpc(dAtA, i, uint64(size))
+	}"
+CWE-798,7,"{ID: ""sendgrid"", Name: ""SendGrid"", Host: ""api.sendgrid.com"", Description: ""Email delivery API"", AuthType: ""bearer"", SuggestedCredentialKey: ""SENDGRID_API_KEY""},
+	{ID: ""sentry"", Name: ""Sentry"", Host: ""sentry.io"", Description: ""Error tracking and performance monitoring"", AuthType: ""bearer"", SuggestedCredentialKey: ""SENTRY_AUTH_TOKEN""},
+	{ID: ""shopify"", Name: ""Shopify"", Host: ""*.myshopify.com"", Description: ""Shopify e-commerce API"", AuthType: ""api-key"", SuggestedCredentialKey: ""SHOPIFY_ACCESS_TOKEN"", Header: ""X-Shopify-Access-Token""},"
+CWE-22,1,"func readFirmwareManifestRaw(path string) (FirmwareManifest, bool) {
+	data, err := os.ReadFile(path)
+	if err != nil {"
+CWE-78,5,"func executeCMD(commandName string, params []string) (string, error) {
+	cmd := exec.Command(commandName, params...)
+	buf, err := cmd.Output()"
+CWE-79,6,"w.WriteHeader(http.StatusNotFound)
+		w.Write([]byte(fmt.Sprintf(""%s %d not found"", strings.TrimSuffix(vars[""resource""], ""s""), id)))
+		return"
+CWE-79,6,"}
+	return template.JS(b)
+}"
+CWE-79,6,"w.WriteHeader(http.StatusOK)
+	_, _ = w.Write(out)
+}"
+CWE-338,3,"mode := data.IncludeDataOnly
+			delta := rand.Float64() - 0.5
+			walker += delta"
+CWE-190,0,"i -= size
+			i = encodeVarintRpc(dAtA, i, uint64(size))
+		}"
+CWE-89,8,"}
+		query += fmt.Sprintf(""($%d)"", i-start+1)
+		args = append(args, fmt.Sprintf(""bench_user_%d"", i))"
+CWE-78,5,"func openClawDashboardURL(ctx context.Context, binary string) (string, error) {
+	cmd := exec.CommandContext(ctx, binary, ""--profile"", openClawWebProfile, ""dashboard"", ""--no-open"")
+	output, err := cmd.CombinedOutput()"
+CWE-190,0,"binary.BigEndian.PutUint32(b[o:], uint32(e.vLen))
+		o += lszSize"
+CWE-918,9,"for i := 0; i < maxRequestRetry; i++ {
+		resp, err = p.httpClient.Do(req)
+		if err != nil {"
+CWE-798,7,"SecretKeyRedisURL          = ""redis-url""
+	SecretKeyPostgreSQLURL     = ""postgresql-url""
+	SecretKeyInferenceAPI      = ""inference-api-key"""
+CWE-242,2,"func (n *int32NodeDesc) storeNext(i int, node *int32NodeDesc) {
+	n.next.store(i, unsafe.Pointer(node))
+}"
+CWE-22,1,"func loadDeviceIdentityFromFile(path string) (*deviceIdentity, error) {
+	data, err := os.ReadFile(path)
+	if err != nil {"
+CWE-89,8,"query := fmt.Sprintf(""INSERT INTO %s (%s) VALUES (%s)"", tableName, columnStr, placeholderStr)"
+CWE-78,5,"cmd := exec.Command(""make"", ""-C"", conformancePath, ""BIN_DIR=""+binDir,
+		""REGISTRY=""+conformanceRegistry,
+		""ARCH=""+conformanceArch,
+		""VERSION=""+timestamp,
+		""SYSTEM_SPEC_NAME=""+systemSpecName)
+	if output, err := cmd.CombinedOutput(); err != nil {"
+CWE-338,3,"if c.rndValues {
+				rand.Read(v)
+			} else {"
+CWE-79,6,"rw.Write(body)
+		}"
+CWE-338,3,"func random_float() float64 {
+	return rand.Float64()
+}"
+CWE-22,1,"requirementsPath := filepath.Join(chartPath, ""requirements.yaml"")
+	dat, err := ioutil.ReadFile(requirementsPath)
+	if os.IsNotExist(err) {"
+CWE-338,3,"for i := 0; i < 10; i++ {
+		name := fn + strconv.FormatInt(rand.Int63(), 10)
+		f, err = os.OpenFile(name, os.O_RDWR|os.O_CREATE|os.O_EXCL, perm)"
+CWE-918,9,"}
+	ureq, err := http.NewRequestWithContext(ctx, call.Method, url, bytes.NewReader(call.Body))
+	if err != nil {"
+CWE-798,7,"{ID: ""twilio"", Name: ""Twilio"", Host: ""api.twilio.com"", Description: ""Communication APIs (SMS, voice, email)"", AuthType: ""basic"", SuggestedCredentialKey: ""TWILIO_AUTH_TOKEN""},
+	{ID: ""vercel"", Name: ""Vercel"", Host: ""api.vercel.com"", Description: ""Vercel deployment platform"", AuthType: ""bearer"", SuggestedCredentialKey: ""VERCEL_TOKEN""},
+}"
+CWE-400,4,"server := http.Server{Handler: mux}
+					go func() {"
+CWE-190,0,"} else {
+					maxB = append(maxB[:len(maxB)-n], byte(r))
+				}"
+CWE-190,0,"return thrift.PrependError(fmt.Sprintf(""%T write field begin error 1284:cacheLookupResult: "", p), err) }
+    if err := oprot.WriteI32(ctx, int32(*p.CacheLookupResult_)); err != nil {
+    return thrift.PrependError(fmt.Sprintf(""%T.cacheLookupResult (1284) field write error: "", p), err) }"
+CWE-242,2,"out.Protocol = corev1.Protocol(in.Protocol)
+	out.Error = (*string)(unsafe.Pointer(in.Error))
+	return nil"
+CWE-400,4,"serverMux.Handle(""/metrics"", promhttp.Handler())
+	srv.server = &http.Server{
+		Addr:    opts.Addr,
+		Handler: serverMux,
+	}"
+CWE-242,2,"}
+	out.MaxUnavailable = (*intstr.IntOrString)(unsafe.Pointer(in.MaxUnavailable))
+	return nil"
+CWE-338,3,"service := services[rand.Intn(len(services))]
+		method := methods[rand.Intn(len(methods))]
+		path := paths[rand.Intn(len(paths))]"
+CWE-78,5,"id := os.Getpid()
+	cmd := exec.Command(""/bin/bash"", ""-c"", ""kill -HUP ""+strconv.Itoa(id))
+	if _, err := cmd.Output(); err != nil {"
+CWE-918,9,"resp, err := c.HTTPClient.Do(req)
+	if err != nil {"
+CWE-190,0,"TokenBump:    uint8(protoAccount.TokenBump),
+		UnlockBump:   uint8(protoAccount.UnlockBump),
+		WithdrawBump: uint8(protoAccount.WithdrawBump),"
+CWE-78,5,"cmd := exec.Command(""mkdir"", ""-p"", n)
+	out, err := cmd.CombinedOutput()"
+CWE-22,1,"opts.config.DumpPath = filepath.Dir(f)
+		logger, err = os.OpenFile(f, defaultLoggerFlags, defaultLoggerPerm)
+		if err != nil && os.IsNotExist(err) {"
+CWE-338,3,"}
+	res := 100. * rand.Float32() 
+	for i, v := range weights {"
+CWE-242,2,"v := atomic.LoadInt32((*int32)(unsafe.Pointer(&m.Mutex)))
+	v = v >> mutexWaiterShift"
+CWE-400,4,"r.Body = http.MaxBytesReader(w, r.Body, shared.UploadMaxSize)
+	if err := r.ParseMultipartForm(openAIUploadMaxMemory); err != nil {
+		if strings.Contains(strings.ToLower(err.Error()), ""too large"") {"
+CWE-338,3,"return &IsExpr{
+		Right: ops[rand.IntN(len(ops))],
+		Left:  g.Expression(genConfig),"
+CWE-918,9,"resp, err := client.Do(proxyReq)
+	if err != nil {"
+CWE-190,0,"NetworkName:      network.Name,
+		AttachTTY:        term.IsTerminal(int(os.Stdin.Fd())),
+		Keep:             keep,"
+CWE-918,9,"req, err := http.NewRequest(http.MethodPost, addr+""/v1/sessions"", bytes.NewReader(reqBody))
+	if err != nil {"
+CWE-918,9,"path := pattern.Path(r.Context())
+	path := pattern.Path(r.Context())
+	path := pattern.Path(r.Context())"
+CWE-190,0,"} else {
+			o = msgp.AppendArrayHeader(o, uint32(len(z.PartActualSizes)))
+			for za0007 := range z.PartActualSizes {"
+CWE-79,6,"rw.WriteHeader(http.StatusOK) 
+		_, _ = rw.Write(s.bootstrapContent)
+		return"
+CWE-79,6,"fmt.Fprintf(w, ""path: %s\n"", r.URL.Path)
+		fmt.Fprintf(w, ""query: %s\n"", r.URL.RawQuery)
+		fmt.Fprintf(w, ""body: %s\n"", string(body))"
+CWE-400,4,"proxy.server = &http.Server{
+		Handler:  proxy,
+		ErrorLog: log.New(logger.LineWriter(LogError, '!'), """", 0),
+	}"
+CWE-22,1,"for _, match := range matches {
+				data, err := os.ReadFile(match)
+				if err != nil || !strings.Contains(string(data), ""discord-api-types/v10"") {"
+CWE-22,1,"t.Helper()
+	content, err := os.ReadFile(filename)
+	if err != nil {"
+CWE-79,6,"entry.Info(""Deleted"")
+	w.Write([]byte(fmt.Sprintf(""%s %d successfully deleted"", strings.TrimSuffix(vars[""resource""], ""s""), id)))
+}"
+CWE-918,9,"var sessionCookie *http.Cookie
+	res, err := c.Get(u)
+	require.NoError(t, err)"
+CWE-22,1,"}
+			f, err := os.Open(fname)
+			if err != nil {"
+CWE-798,7,"const (
+		errorCodeInvalidAuthSessionToken           = ""invalid_auth_session_token""
+		errorCodeInvalidPasswordUpdateSessionToken = ""invalid_password_update_session_token"""
+CWE-79,6,"}
+	content := template.HTML(contentStr)
+	lanes := make([]template.HTML, maxLanes)"
+CWE-78,5,"id := os.Getpid()
+	cmd := exec.Command(""/bin/bash"", ""-c"", ""kill -HUP ""+strconv.Itoa(id))
+	if _, err := cmd.Output(); err != nil {"
+CWE-918,9,"result := &Result{}
+	resp, err := client.Do(req)"
+CWE-78,5,"content, err := exec.Command(buildCommand, buildArgs...).CombinedOutput()
+		if err != nil {"
+CWE-338,3,"AlertInstanceKey: AlertInstanceKey{
+			RuleOrgID:  rand.Int63n(1500),
+			RuleUID:    util.GenerateShortUID(),"
+CWE-338,3,"func (g *movr) movrPromoCodesInitialRow(rowIdx int) []interface{} {
+	rng := rand.New(rand.NewPCG(RandomSeed.Seed(), uint64(rowIdx)))
+	code := strings.ToLower(strings.Join(g.faker.Words(rng, 3), `_`))"
+CWE-89,8,"query := fmt.Sprintf(""INSERT INTO %s (%s) VALUES (%s)"",
+		quoteIdentifier(tableName),
+		strings.Join(quotedCols, "", ""),
+		strings.Join(placeholders, "", ""))"
+CWE-798,7,"{ID: ""cloudflare"", Name: ""Cloudflare"", Host: ""api.cloudflare.com"", Description: ""Cloudflare API"", AuthType: ""bearer"", SuggestedCredentialKey: ""CLOUDFLARE_API_TOKEN""},
+	{ID: ""datadog"", Name: ""Datadog"", Host: ""api.datadoghq.com"", Description: ""Monitoring and analytics"", AuthType: ""api-key"", SuggestedCredentialKey: ""DATADOG_API_KEY"", Header: ""DD-API-KEY""},
+	{ID: ""github"", Name: ""GitHub"", Host: ""api.github.com"", Description: ""GitHub REST API"", AuthType: ""bearer"", SuggestedCredentialKey: ""GITHUB_TOKEN""},"
+CWE-400,4,"ms := &http.Server{Handler: promhttp.HandlerFor(registry, promhttp.HandlerOpts{Registry: registry})}
+	g.Add(func() error {"
+CWE-22,1,"for attempt := 1; attempt <= maxRetries; attempt++ {
+		f, err := os.Open(abs)
+		if err != nil {"
+CWE-798,7,"}
+	usePreconfig := vercelToken == ""__USE_PRECONFIG__"" || strings.TrimSpace(vercelToken) == """"
+	if usePreconfig {"
+CWE-918,9,"resp, err := http.DefaultClient.Do(req)
+		if err != nil {"
+CWE-918,9,"start := time.Now()
+	resp, err := client.HTTP.Do(req)"
+CWE-190,0,"}
+		pkt.TransportHeader.TCP.DstPort = int32(r)
+	}"
+CWE-798,7,"{ID: ""twilio"", Name: ""Twilio"", Host: ""api.twilio.com"", Description: ""Communication APIs (SMS, voice, email)"", AuthType: ""basic"", SuggestedCredentialKey: ""TWILIO_AUTH_TOKEN""},
+	{ID: ""vercel"", Name: ""Vercel"", Host: ""api.vercel.com"", Description: ""Vercel deployment platform"", AuthType: ""bearer"", SuggestedCredentialKey: ""VERCEL_TOKEN""},
+}"
+CWE-89,8,"if len(tables) > 0 {
+			query += fmt.Sprintf("" and table_name not in (%s)"", strings.Repeat("",?"", len(tables))[1:])
+			for _, b := range tables {"
+CWE-798,7,"innkeeperUrlUsage   = ""url for the innkeeper service""
+	oauthTokenUsage     = ""oauth token used to authenticate to innkeeper""
+	etcdOAuthTokenUsage = ""oauth token used to authenticate to etcd"""
+CWE-338,3,"func random_float() float64 {
+	return rand.Float64()
+}"
+CWE-22,1,"b, err := os.ReadFile(filepath.Join(testdataDir, entry.Name()))
+		if err != nil {"
+CWE-22,1,"slog.Debug(""AddServicesFromDescriptorsFilePB"", slog.String(""filepath"", filepath))
+	descBytes, err := os.ReadFile(filepath)
+	if err != nil {"
+CWE-89,8,"if pl.config.Listener.IsUpdateEnabled() {
+		triggerSQL := fmt.Sprintf(`
+			CREATE TRIGGER %s_update_trigger
+			AFTER UPDATE ON %s
+			FOR EACH ROW EXECUTE FUNCTION notify_%s_changes();
+		`, pl.config.Database.Table, pl.config.Database.Table, pl.config.Database.Table)"
+CWE-338,3,template := templates[rand.Intn(len(templates))]
+CWE-79,6,"attrs, thenTime.Format(time.RFC3339), friendlyText)
+	return template.HTML(htm)
+}"
+CWE-400,4,"func (c *Context) BindMultipart(out any) error {
+	if err := c.request.ParseMultipartForm(c.okapi.maxMultipartMemory); err != nil {
+		return fmt.Errorf(""invalid multipart form: %w"", err)"
+CWE-190,0,"}
+		activeConnections += int(val)
+	}"
+CWE-400,4,"defer wg.Done()
+		httpServer := &http.Server{
+			Addr:    fmt.Sprintf("":%d"", workerConfig.HealthCheckPort()),
+			Handler: router,
+		}
+		if err := api_common.RunServer(httpServer, logger); err != nil {"
+CWE-89,8,"var pendingCount int
+		countQuery := fmt.Sprintf(`
+			SELECT count(*)
+			FROM [SHOW JOBS]
+			WHERE job_id IN (%s)
+			  AND status NOT IN ('succeeded', 'failed', 'canceled')`,
+			strings.Join(placeholders, "", ""))"
+CWE-338,3,"jitterFactor:   jitterFactor,
+		rng:            rand.New(rand.NewSource(time.Now().UnixNano())), 
+	}"
+CWE-400,4,"metricsServer := &http.Server{
+		Addr:    host + "":"" + strconv.FormatUint(metricsPort, 10),
+		Handler: promhttp.HandlerFor(registry, promhttp.HandlerOpts{Registry: registry})}
+	g.Add(func() error {"
+CWE-918,9,"resp, err := c.HTTPClient.Do(req)
+	if err != nil {"
+CWE-338,3,"hists:  reg.GetHandle(),
+			rand:   rand.New(rand.NewSource(int64((i + 1)) * RandomSeed.Seed())),
+			buf:    make([]byte, w.payload),"
+CWE-338,3,"func (t *MySQLCursor) Rowid() (int64, error) {
+	return rand.Int64(), nil
+}"
+CWE-190,0,"position := cqnp.computeCounterForShard(shardId, uint32(len(syncedNodesForShard)))
+	sliceToRet := append(syncedNodesForShard[position:], syncedNodesForShard[:position]...)"
+CWE-798,7,"AuthLoginToken = ""auth-login-token"" 
+)"
+CWE-798,7,"InnoDBFtDefaultStopwordName = ""innodb_ft_default_stopword"""
+CWE-242,2,"acc += mix(runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+16*6))^xsecret_096, runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+16*6+8))^xsecret_104)
+		acc += mix(runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+16*7))^xsecret_112, runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+16*7+8))^xsecret_120)"
+CWE-242,2,"func (n *int16Node) storeNext(i int, node *int16Node) {
+	n.next.store(i, unsafe.Pointer(node))
+}"
+CWE-918,9,"},
+	}).Get(au)
+	cmdx.CheckResponse(err, http.StatusOK, resp)"
+CWE-22,1,"pemPrivateFile, err := os.Create(path)
+	if err != nil {"
+CWE-190,0,"for _, row := range rows {
+		res[row.Destination] = uint64(row.Amount)
+	}"
+CWE-79,6,"}
+		ctx.Data[""FileContent""] = gotemplate.HTML(output.String())"
+CWE-22,1,"func RemoveRule(policyPath, policyName string, ruleIndex int) error {
+	data, err := os.ReadFile(policyPath)
+	if err != nil {"
+CWE-242,2,"}
+	out.InitContainers = *(*[]core.Container)(unsafe.Pointer(&in.InitContainers))
+	out.Containers = *(*[]core.Container)(unsafe.Pointer(&in.Containers))"
+CWE-79,6,"w.Header().Set(""Content-Disposition"", fmt.Sprintf(""attachment; filename=%q"", domain+"".crt""))
+		w.Write(data)
+	}"
+CWE-918,9,"resp, err := c.HTTPClient.Do(req)
+	if err != nil {"
+CWE-400,4,"if s.Port() != s.HealthCheckPort() && healthChecker != nil && healthChecker != server {
+		httpHealthChecker = &http.Server{
+			Addr:    fmt.Sprintf("":%d"", s.HealthCheckPort()),
+			Handler: healthChecker,
+		}
+	}"
+CWE-89,8,"query := `TRUNCATE ` + quoteIdentifier(p.config.migrationsSchemaName) + `.` + quoteIdentifier(p.config.migrationsTableName)
+	if _, err := tx.Exec(query); err != nil {"
+CWE-338,3,"if md.IsList() {
+			return []int{rand.Intn(100), rand.Intn(100), rand.Intn(100)}
+		}"
+CWE-798,7,"AuthorizationEndpointPath = ""/oauth2/authorize""
+	TokenEndpointPath         = ""/oauth2/token"" 
+	CallbackEndpointPath      = ""/callback"""
+CWE-190,0,"case uint64:
+		return int(n)
+	case float32:"
+CWE-190,0,"dayOffsetted := time.Date(year, time.January, 0, 0, 0, 0, 0, time.Local).AddDate(0, 0, int(*dt.dayOfYear))
+		month = int(dayOffsetted.Month())"
+CWE-798,7,"`
+	defaultChangePasswordStatement = `
+ALTER ROLE ""{{username}}"" WITH PASSWORD '{{password}}';
+`"
+CWE-89,8,"if len(tables) > 0 {
+			query += fmt.Sprintf("" AND table_name not IN (%s)"", strings.Repeat("",?"", len(tables))[1:])
+			for _, b := range tables {"
+CWE-79,6,"}
+	return template.HTML(`<span class=""lp-action-verb"">Drop</span> the <strong>` +
+		fmt.Sprintf(""%d"", n) + ` unused ` + plural +
+		`</strong> from <code class=""lp-action-target"">` + template.HTMLEscapeString(roleLabel) +
+		`</code> <span class=""lp-action-note"">(use the suggested YAML below)</span>`)
+}"
+CWE-89,8,"query := fmt.Sprintf(`INSERT INTO github.%s (id, repo, data) 
+			VALUES ($1, $2, $3) 
+			ON CONFLICT (id, repo) DO UPDATE SET data = $3`, table)"
+CWE-242,2,"newVal := &ownedLock{userId, currLock.Count + 1}
+			if atomic.CompareAndSwapPointer(dest, curr, unsafe.Pointer(newVal)) {
+				return nil"
+CWE-918,9,"req, err := http.NewRequestWithContext(ctx, originalReq.Method, targetURL, bodyReader)
+	if err != nil {"
+CWE-242,2,"}
+			acc += mix(runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+16))^xsecret_032, runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+24))^xsecret_040)
+			acc += mix(runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+uintptr(length-32)))^xsecret_048, runtimex.ReadUnaligned64(unsafe.Pointer(uintptr(xinput)+uintptr(length-24)))^xsecret_056)"
+CWE-400,4,"tlsServer := &http.Server{
+				Addr:    fmt.Sprintf("":%s"", opts[""SSL_PORT""]),
+				Handler: handler,
+			}"
+CWE-798,7,"BKTokenForTest = ""bk-token-for-test"""
+CWE-338,3,"rpm[j] = int64(1000 + rand.Intn(2500))
+			power[j] = roundTo(5+rand.Float64()*95, 1)
+		}"
+CWE-400,4,"mux.HandleFunc(""/version"", corsHandlerFunc(AuditorVersionHandlerFunc))
+	server := &http.Server{Addr: addr, Handler: mux}"
+CWE-400,4,"srv := &http.Server{
+			Addr:    "":"" + port,
+			Handler: s.GetRouter(),
+		}"
+CWE-79,6,"w.WriteHeader(http.StatusBadGateway)
+			fmt.Fprintf(w, ""valla: no route for host %q\n\nConfigured routes:\n"", r.Host)
+			for h := range table {"
+CWE-89,8,"if m.haEnabled {
+		createTableQuery := `CREATE TABLE IF NOT EXISTS ` + m.haTable + ` (` +
+			`  ha_key      TEXT COLLATE ""C"" NOT NULL,` +
+			`  ha_identity TEXT COLLATE ""C"" NOT NULL,` +
+			`  ha_value    TEXT COLLATE ""C"",` +
+			`  valid_until TIMESTAMP WITH TIME ZONE NOT NULL,` +
+			`  CONSTRAINT ha_key PRIMARY KEY (ha_key)` +
+			`);`
+		if _, err := txn.Exec(createTableQuery); err != nil {"
+CWE-918,9,"resp, err := c.HTTPClient.Do(req)
+	if err != nil {"
+CWE-918,9,"for {
+		resp, err := client.Do(req)
+		if err == nil {"
+CWE-22,1,"if targetCAFile != """" {
+		cas, err := os.ReadFile(targetCAFile)
+		if err != nil {"
+CWE-798,7,"AccessTokenInspected semconv.Event = ""OAuth2AccessTokenInspected"""
+CWE-190,0,"if bucketIdx == nextBucketIdx { 
+			count += int64(bucketCounts[i])
+			continue"
+CWE-190,0,"copy(page.Data[off:], nameBytes)
+		off += uint16(len(nameBytes))
+		binary.LittleEndian.PutUint32(page.Data[off:], c.FirstPageID)"
+CWE-79,6,"w.Write(response.Success(w, imageURL))
+}"
+CWE-798,7,"SemiFungibleTokens = ""semi-fungible-tokens""
+	NonFungibleTokens  = ""non-fungible-tokens""
+)"
+CWE-79,6,"}
+		_, _ = w.Write(file)
+	} else {"
+CWE-400,4,"go func() {
+			start := time.Now()"
+CWE-89,8,"if len(tables) > 0 {
+			query += fmt.Sprintf("" and table_name not in (%s)"", strings.Repeat("",?"", len(tables))[1:])
+			for _, b := range tables {"
+CWE-338,3,"for i := range b {
+		b[i] = letterRunes[rand.Intn(len(letterRunes))]
+	}"
+CWE-79,6,"} else if strings.EqualFold(req.URL.Path, ""/robots.txt"") {
+		_, _ = fmt.Fprintf(w, ""User-agent: *\nDisallow: / # %s"", reflection)
+	} else if stringsutil.HasSuffixI(req.URL.Path, "".json"") {"
+CWE-338,3,"clientIds := []string{""ABCabc123._-"", ""FooBar"", ""2002-02-02.1_1""}
+		clientId := clientIds[rand.Intn(len(clientIds))]
+		base[""ClientID""] = clientId"
+CWE-338,3,"min := 0
+	idx := rand.Intn(max-min+1) + min"
+CWE-89,8,"explainQuery := ""EXPLAIN ESTIMATE "" + rawQuery
+	row := t.connection.QueryRowContext(context.Background(), explainQuery, args...)"
+CWE-242,2,"out.Port = (*intstr.IntOrString)(unsafe.Pointer(in.Port))
+	out.EndPort = (*int32)(unsafe.Pointer(in.EndPort))
+	return nil"
+CWE-338,3,"if userMax > userMin {
+		targetUserCount = userMin + rand.Intn(userMax-userMin+1)
+	}"
+CWE-78,5,"}
+	cmd := exec.Command(storage.WhisperKitPath, cmdArgs...)
+	log.GetLogger().Info(""WhisperKitProcessor转录开始"", zap.String(""cmd"", cmd.String()))"
+CWE-400,4,server := &http.Server{Handler: s.handlerGw()}
+CWE-400,4,"go func(namespace, teamName string, ops []*v1.MutateOperation) {
+			start := time.Now()"
+CWE-190,0,"var cLogEntry [cLogEntrySize]byte
+	binary.BigEndian.PutUint64(cLogEntry[:], uint64(poff))
+	binary.BigEndian.PutUint32(cLogEntry[offsetSize:], uint32(len(d)))"
+CWE-79,6,"return Navigation{
+			Login: template.URL(p.login()),
+			Reset: template.URL(p.resetPW()),"
+CWE-79,6,"w.Header().Set(""Content-Type"", string(expfmt.NewFormat(expfmt.TypeTextPlain)))
+	_, _ = w.Write(c.cache)
+}"
+CWE-400,4,"go svr.HandleListener(svr.sshTunnelListener, true)"
+CWE-22,1,"}
+	data, err := os.ReadFile(configPath)
+	if err != nil {"
+CWE-338,3,"interceptors: make(map[FaultType][]FaultInterceptor),
+		rng:          rand.New(rand.NewSource(config.Seed)),
+		events:       make([]ChaosEvent, 0),"
+CWE-79,6,"setAPIHeaders(w)
+	if _, err := w.Write(raw); err != nil {
+		log.Printf(""writeRawJSON: write error: %v"", err)"
+CWE-338,3,"for i := range b {
+		b[i] = letterRunes[rand.Intn(len(letterRunes))]
+	}"
+CWE-400,4,"server := &http.Server{
+		Addr:    "":"" + s.config.HTTPPort,
+		Handler: mux,
+	}"
+CWE-22,1,"}
+	data, err := os.ReadFile(path)
+	if err != nil {"
+CWE-78,5,"installCmd := osexec.Command(rampartBin, ""serve"", ""install"")
+	installCmd.Stdout = w"
+CWE-798,7,"},
+				&cli.StringFlag{
+					Name:    ""database-url"",
+					Usage:   ""PostgreSQL connection string"",
+					Value:   ""postgres:
+					Sources: cli.EnvVars(saas.EnvDatabaseURL),
+				},
+				&cli.StringFlag{"
+CWE-918,9,"httpReq, err := http.NewRequestWithContext(ctx, ""POST"", url, bytes.NewReader(jsonBody))
+	if err != nil {"
+CWE-798,7,"func (d *DemoClient) RotateWebhookSecret(ctx context.Context, webhookID string) (*domain.RotateWebhookSecretResponse, error) {
+	return &domain.RotateWebhookSecretResponse{
+		ID:            webhookID,
+		WebhookSecret: ""whsec_demo_rotated_987654321"",
+	}, nil
+}"
+CWE-79,6,"if err != nil {
+		w.Write(response.Error(w, http.StatusNotFound, err.Error()))
+		return"
+CWE-190,0,"scs := []nacosConstant.ServerConfig{
+		*nacosConstant.NewServerConfig(addrAndIP[0], uint64(port)),
+	}"
+CWE-79,6,"""scopeDetailHTML"": func(detail string) template.HTML {
+			return template.HTML(renderInlineCode(detail))
+		},"
+CWE-22,1,"return func(cfg *OpenPolicyAgentInstanceConfig) error {
+		content, err := os.ReadFile(file)
+		if err != nil {"
+CWE-78,5,"cmd := exec.Command(""/bin/bash"", script, ""start"", fmt.Sprintf(""%d"", mp.Port))
+		cmd.Dir = mp.ProjectDir"
+CWE-78,5,"goCmd := exec.Command(""go"", ""mod"", ""init"", args[0])
+	goCmd.Stdout = os.Stdout"
+CWE-918,9,"resp, err := c.HTTPClient.Do(req)
+	if err != nil {"
+CWE-798,7,"innkeeperUrlFlag   = ""innkeeper-url""
+	oauthTokenFlag     = ""oauth-token""
+	inlineRoutesFlag   = ""routes"""
+CWE-918,9,"client := &http.Client{}
+	resp, err := client.Do(req)
+	check(err)"
+CWE-242,2,"func vtabRenameTrampoline(tls *libc.TLS, pVTab uintptr, zNew uintptr) int32 {
+	vw := (*vtabWrapper)(unsafe.Pointer(pVTab))
+	xvtables.mu.RLock()"
+CWE-918,9,"request, err := http.NewRequest(""POST"", baseURL, body)
+		request.Header.Set(""Content-Type"", ""application/json;"")"
+CWE-79,6,"responseText := generateNewChannelLink(streamURL, channel.CMD_ID, channel.CMD_CH_ID)
+		w.Write([]byte(responseText))"
+CWE-338,3,"year := rand.Intn(2100) + 1
+	month := rand.Intn(12) + 1
+	day := rand.Intn(28) + 1"
+CWE-190,0,"l = m.Failed.Size()
+		n += 1 + l + sovGenerated(uint64(l))
+	}"
+CWE-338,3,"beamIdx := rand.Intn(len(opts.beamSizes))
+			minRecall := opts.minRecall[beamIdx]"
+CWE-190,0,"CallCount: uint64(dependency.CallCount),
+				Source:    dependency.Source,"
+CWE-79,6,"if err == nil {
+			return template.HTML(data)
+		}"
+CWE-918,9,"req, err := http.NewRequestWithContext(ctx, method, fullURL, bodyReader)
+	if err != nil {"
+CWE-242,2,"out.FSGroup = (*int64)(unsafe.Pointer(in.FSGroup))
+	out.FSGroupChangePolicy = (*corev1.PodFSGroupChangePolicy)(unsafe.Pointer(in.FSGroupChangePolicy))
+	out.Sysctls = *(*[]corev1.Sysctl)(unsafe.Pointer(&in.Sysctls))"
+CWE-22,1,"} else {
+			config, err = os.ReadFile(configFile)
+			if err != nil {"
+CWE-190,0,"err = entx.WithTx(l.ctx, l.svcCtx.DB, func(tx *ent.Tx) error {
+		file, err := tx.File.UpdateOneID(uuidx.ParseUUIDString(req.Id)).SetStatus(uint8(req.Status)).Save(l.ctx)"
+CWE-89,8,"exampleQuery := fmt.Sprintf(""SELECT DISTINCT TOP (@p1) CAST(%s AS NVARCHAR(MAX)) FROM %s WHERE %s IS NOT NULL"",
+		quotedColumn, fullQuotedTable, quotedColumn)
+	rows, err := db.Pool.QueryContext(ctx, exampleQuery, sql.Named(""p1"", 3))"
+CWE-918,9,"client := &http.Client{Timeout: 30 * time.Second}
+        resp, err := client.Do(req)
+        if err != nil {"
+CWE-89,8,"func countParquetRows(ctx context.Context, db *sql.DB, fileListSQL string) (int64, error) {
+	query := fmt.Sprintf(`SELECT SUM(num_rows) FROM parquet_metadata(%s)`, fileListSQL)
+	var count int64"
+CWE-338,3,"Lang:          lang,
+					PossiblySensitive: rand.Float32() < 0.1,
+				}"
