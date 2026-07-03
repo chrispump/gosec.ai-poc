@@ -64,7 +64,7 @@ Copy `.env.example` to `.env` and set your `GITHUB_TOKEN` if you want to run min
 ```bash
 
 # 1. fetch Go VulnDB data (requires GITHUB_TOKEN)
-python src/fetch_vulndb.py
+python src/fetch_vulndb_nvd.py
 
 # 2. mine Go repos (requires GITHUB_TOKEN)
 python src/mine_gosec.py
